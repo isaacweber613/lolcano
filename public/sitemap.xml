@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/explore</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/lab</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/judge</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/c/work</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/c/dogs</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/c/coffee</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/c/phones</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/c/kids</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/c/dinosaurs</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/c/pizza</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lolcano.ynbsd6242.workers.dev/c/fresh-lab</loc><changefreq>hourly</changefreq><priority>0.6</priority></url>
+</urlset>

@@ -1,0 +1,1658 @@
+[
+  {
+    "id": 1,
+    "text": "My last boss said I was the most organized person he'd ever fired.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on typical firing feedback, unexpected and relatable.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 2,
+    "text": "My job is secure. Nobody else wants it.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on job security creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 3,
+    "text": "I don't have a job. I have a place I go to be ignored for eight hours.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable twist on unemployment, unexpected dark humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 4,
+    "text": "The best part of working from home is that my commute is a hallway, and I'm still late.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable situation with unexpected twist creates humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 5,
+    "text": "This meeting could have been an email. The email could have been a nap.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist adds surprise to common frustration",
+    "label": "Solid snort"
+  },
+  {
+    "id": 6,
+    "text": "I was told to think outside the box, so I left the meeting and went to the beach.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever twist, but somewhat predictable and corny",
+    "label": "Solid snort"
+  },
+  {
+    "id": 7,
+    "text": "My boss told me to give 110 percent, so I gave 100 percent twice.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common phrase, unexpected literal interpretation",
+    "label": "Solid snort"
+  },
+  {
+    "id": 8,
+    "text": "My boss said, 'We're like a family here.' So I asked for my allowance and got sent to HR.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common workplace phrase, unexpected yet relatable punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 9,
+    "text": "Our office fridge has a 'clean me' sign that's been there so long it has its own parking spot.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever observation with a relatable and silly twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 10,
+    "text": "I brought a plant to my desk to make the office feel more alive. It's now the only thing that gets watered.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on office dynamics and plant care",
+    "label": "Solid snort"
+  },
+  {
+    "id": 11,
+    "text": "I spent ten minutes proofreading an email so I'd sound smart, then sent it to the wrong Rachel.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick twist and unexpected ending create surprise and humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 12,
+    "text": "My inbox is at zero. I archived everything without reading it and called it aggressive optimism.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common situation, unexpected spin.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 13,
+    "text": "They asked where I see myself in five years, so I said, 'Probably answering this question.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common interview question, unexpected self-deprecation",
+    "label": "Solid snort"
+  },
+  {
+    "id": 14,
+    "text": "I said my biggest weakness was honesty. They said that wasn't a weakness. I said, 'I know. I was lying.'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Clever twist creates unexpected surprise and delight.",
+    "label": "Certified killer"
+  },
+  {
+    "id": 15,
+    "text": "They say money talks. Mine only says goodbye.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever twist, but somewhat predictable punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 16,
+    "text": "I'm not broke. I'm living in an expensive fantasy where I can afford things.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on financial denial, relatable surprise",
+    "label": "Solid snort"
+  },
+  {
+    "id": 17,
+    "text": "I did my own taxes this year. The government was so impressed they offered to do them for me next year.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on tax expectation, moderately surprising",
+    "label": "Solid snort"
+  },
+  {
+    "id": 18,
+    "text": "Filing taxes is just telling the government how much you earned and then apologizing for it.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever observation, but somewhat relatable and predictable",
+    "label": "Solid snort"
+  },
+  {
+    "id": 19,
+    "text": "I went to the store for milk and came back with $87 of snacks and no milk.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable, unexpected twist creates humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 20,
+    "text": "I don't need a shopping list. I have a vague feeling of superiority and a full cart.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever observation with a relatable, humorous twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 21,
+    "text": "I bought a reusable shopping bag for the environment. I've forgotten it every single time for four years.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Self-deprecation and relatability make this joke amusingly honest",
+    "label": "Solid snort"
+  },
+  {
+    "id": 22,
+    "text": "My side hustle is looking for a main hustle.",
+    "score": 6,
+    "verdict": "mild",
+    "note": "Clever wordplay, but somewhat predictable and dry",
+    "label": "Mild smirk"
+  },
+  {
+    "id": 23,
+    "text": "I tried to sell my old stuff online. So far I've sold one thing to my mom, and she wants a refund.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, relatable twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 24,
+    "text": "My teacher said I had potential. I used it to get out of trouble.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever twist, but somewhat predictable punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 25,
+    "text": "School taught me that the loudest person in the group project is usually the one who didn't do the project.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever observation with a relatable and unexpected twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 26,
+    "text": "I was in charge of the class hamster for two days, and I only lost him once.",
+    "score": 6,
+    "verdict": "mild",
+    "note": "Mildly amusing, but somewhat predictable and corny",
+    "label": "Mild smirk"
+  },
+  {
+    "id": 27,
+    "text": "My dog ate my homework, so I ate his. Now we're both failing.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 28,
+    "text": "I finished my homework in five minutes. My teacher said it looked like it took five minutes.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common experience, unexpected yet relatable punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 29,
+    "text": "I told my teacher I forgot my homework. She said I forgot it yesterday. I said, 'I know. I was hoping you'd forget too.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist with unexpected teacher response and relatable situation",
+    "label": "Solid snort"
+  },
+  {
+    "id": 30,
+    "text": "My teacher told me to stop talking, so I started thinking out loud. She said, 'Think quieter.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on teacher's request, unexpected punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 31,
+    "text": "I went into the exam knowing everything. Then they handed out the questions.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick twist creates unexpected surprise and humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 32,
+    "text": "My teacher said the test wasn't a popularity contest, so I didn't vote for it.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common phrase, unexpected application",
+    "label": "Solid snort"
+  },
+  {
+    "id": 33,
+    "text": "College taught me two things: how to write a cover letter and how to be poor with confidence.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable twist on college experience with clear punch.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 34,
+    "text": "I graduated with honors. Mine were the ones that actually showed up.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on expectation, fairly surprising and clear",
+    "label": "Solid snort"
+  },
+  {
+    "id": 35,
+    "text": "The only thing my kids listen to is the sound of me opening a bag of chips.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable and unexpected twist on parenting struggles",
+    "label": "Solid snort"
+  },
+  {
+    "id": 36,
+    "text": "I asked my son what he learned at school today. He said, 'Nothing.' Then he asked if he had to go tomorrow.",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Certified killer"
+  },
+  {
+    "id": 37,
+    "text": "I told my kids I was going to count to three. They asked what happens at three. I said, 'I don't know, I've never gotten past two.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 38,
+    "text": "My kid asked me what a synonym is. I said, 'It's a word that means the same as another word.' He said, 'Like bedtime and grounded?'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Clever unexpected twist creates surprise and delight",
+    "label": "Certified killer"
+  },
+  {
+    "id": 39,
+    "text": "My brother and I fought over the TV remote for ten years. Neither of us ever got to watch what we wanted.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common childhood experience",
+    "label": "Solid snort"
+  },
+  {
+    "id": 40,
+    "text": "My sister said I was adopted. I'd argue, but the family photos are starting to look suspicious.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common childhood fear",
+    "label": "Solid snort"
+  },
+  {
+    "id": 41,
+    "text": "When I was a kid, I thought having money meant having a wallet. I was right.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected laugh.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 42,
+    "text": "My mom told me swallowing a watermelon seed would grow a watermelon in my belly. I believed her until I wondered how I'd get the salt in.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist with unexpected and silly logic",
+    "label": "Solid snort"
+  },
+  {
+    "id": 43,
+    "text": "I was so fast at recess that I could get to the snack table before the bell finished ringing. I was not fast at anything else.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, relatable twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 44,
+    "text": "My best subject was recess. My report card said 'excellent at running' and 'needs improvement at coming back.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on typical report card feedback",
+    "label": "Solid snort"
+  },
+  {
+    "id": 45,
+    "text": "My dating profile says I'm easygoing. I've been trying to pick an answer about what I do for fun for three years.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable humor with a unexpected twist and clear punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 46,
+    "text": "Online dating is just meeting people who are exactly as interesting as their profile picture.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever observation with a relatable and unexpected twist.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 47,
+    "text": "My wife asked if I'd still love her if she were a worm. I said of course. Now I'm worried she's planning something.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 48,
+    "text": "My wife and I still finish each other's sentences. Usually with 'whatever you just said.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Twist on common phrase creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 49,
+    "text": "I had a crush on a girl in class, so I did the obvious thing and avoided eye contact for two years.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable twist on typical crush behavior, unexpected punch.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 50,
+    "text": "My crush asked for my number, and I panicked and gave her the pizza place's number. We're married now, and she still wonders why I answer the phone 'Luigi's.'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Unexpected twist creates surprising and funny connection",
+    "label": "Certified killer"
+  },
+  {
+    "id": 51,
+    "text": "After my breakup, I swore I'd never love again. Then I saw a puppy.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Cute twist, but some may see it coming.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 52,
+    "text": "My ex and I agreed to stay friends. So far we've been doing great: we haven't spoken in a year.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on typical post-breakup friendship",
+    "label": "Solid snort"
+  },
+  {
+    "id": 53,
+    "text": "My cousin's wedding cost $40,000, and the cake was gone before I got a slice. I'd like to speak to the groom.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist on wedding cake expectations.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 54,
+    "text": "I caught the bouquet at my friend's wedding and accidentally hit the bartender in the face. He said, 'I'm flattered, but I'm working.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, unexpected twist creates surprise and humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 55,
+    "text": "My best friend knows everything about me. That's why I'm legally required to keep being nice to her.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Twist on friendship and obligation is unexpectedly funny",
+    "label": "Solid snort"
+  },
+  {
+    "id": 56,
+    "text": "We've been best friends for twenty years. Our main bonding activity is saying 'we should hang out soon.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable humor with a clear and surprising twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 57,
+    "text": "My neighbor mows his lawn at 7 a.m. I mow mine at 7:01 out of spite. It's the closest thing we have to a friendship.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a relatable situation creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 58,
+    "text": "My neighbor's dog barks at me every morning. I've started waving, just to be polite.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 59,
+    "text": "My roommate labeled all the food in the fridge. Then he labeled the air 'Mine.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 60,
+    "text": "The dishes have been in our sink so long they've started applying for residency.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever but familiar concept, decent chuckle likely",
+    "label": "Solid snort"
+  },
+  {
+    "id": 61,
+    "text": "I love my family. They're the only people who can make me scream and then ask what I want for dinner.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable twist with unexpected dark humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 62,
+    "text": "My family group chat has 47 unread messages, and I'm afraid to open them in case they're all about what's for dinner.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Relatable anxiety, but predictable punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 63,
+    "text": "I'd rather get a root canal than do small talk. At least a root canal has a clear ending.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable premise with a clear and surprising punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 64,
+    "text": "My answer to 'What's new?' is always 'Not much,' even if I've been to the moon. It's safer.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common response, unexpected yet relatable punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 65,
+    "text": "I don't need coffee to wake up. I need coffee to be a person who deserves to be awake.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable and darkly humorous, hits with unexpected twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 66,
+    "text": "My coffee order is 'whatever will help me forgive my alarm clock.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable and witty, with a clear and surprising punch.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 67,
+    "text": "I drink tea when I want to feel calm, and then I check my pulse to see why my heart is racing.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Twist on expectation creates surprise and chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 68,
+    "text": "My tea bag's tag says 'relax.' It's the only thing in the house that listens to me.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever play on expectations, mildly amusing but not laugh out loud funny",
+    "label": "Solid snort"
+  },
+  {
+    "id": 69,
+    "text": "I ordered a whole pizza for myself, and they cut it into eight slices. That's eight servings, so it's basically a salad.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever comparison creates unexpected twist on pizza portioning",
+    "label": "Solid snort"
+  },
+  {
+    "id": 70,
+    "text": "Pizza is a circle cut into triangles and served in a square box. The geometry is trying to teach me patience.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever observation with unexpected twist creates surprise and delight.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 71,
+    "text": "A taco is just a salad that folded under pressure.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common food perception, likely to elicit a chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 72,
+    "text": "I tried to make tacos at home, but the shells broke, so we called it a bowl and gave it a promotion.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 73,
+    "text": "The serving size on the chip bag says 'about six chips.' I'm sorry, six what? Six bagfuls?",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on expected meaning, good surprise and punch",
+    "label": "Solid snort"
+  },
+  {
+    "id": 74,
+    "text": "I only buy snacks with a resealable bag. That's how I tell myself I have self-control.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common snacking behavior",
+    "label": "Solid snort"
+  },
+  {
+    "id": 75,
+    "text": "Breakfast is the most important meal of the day, which is why I eat it at 2 p.m. with a side of regret.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Twist on common phrase with unexpected regret adds humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 76,
+    "text": "I set my alarm for 6 a.m. to make a healthy breakfast. Then I hit snooze and called a granola bar 'breakfast.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a relatable morning struggle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 77,
+    "text": "My cooking is so bad the smoke alarm gives me a standing ovation.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever exaggeration with a clear and surprising punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 78,
+    "text": "I follow recipes exactly, except for the ingredients, the measurements, and the order.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on recipe following creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 79,
+    "text": "I went to the grocery store hungry, which is why I'm now the proud owner of four kinds of cheese and no plan.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable situation with unexpected twist and clear punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 80,
+    "text": "I bought a reusable bag to save the planet. I've forgotten it every single time for four years.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable irony and unexpected twist create a chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 81,
+    "text": "I'm on a new diet where I only eat food cut into small pieces. It's called sharing with a toddler.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common situation, relatable and unexpected",
+    "label": "Solid snort"
+  },
+  {
+    "id": 82,
+    "text": "I told my doctor I was on a strict diet. He asked what it was. I said, 'Strict.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick and simple, with a clear unexpected twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 83,
+    "text": "I told myself I'd only have one cookie. Four cookies later, I realized I'd been talking to a very small cookie.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected surprise and laughter",
+    "label": "Solid snort"
+  },
+  {
+    "id": 84,
+    "text": "The cake said 'serves eight.' It didn't say who. I'm only one person, but I'm ambitious.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 85,
+    "text": "My dog knows three commands: sit, stay, and 'why are you holding a slice of cheese?'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 86,
+    "text": "My dog barked at the mailman for twenty minutes, then watched him leave like he was sad to see him go.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 87,
+    "text": "My dog is a rescue. Mostly he rescues me from ever having the last bite of anything.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on the concept of a rescue dog",
+    "label": "Solid snort"
+  },
+  {
+    "id": 88,
+    "text": "My cat has a favorite person, and it's whoever is allergic to cats.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common cat behavior, unexpected yet relatable punch.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 89,
+    "text": "My cat sleeps sixteen hours a day and still expects me to be productive. She's basically my manager.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable twist on cat ownership and work ethic",
+    "label": "Solid snort"
+  },
+  {
+    "id": 90,
+    "text": "I wanted a pet that wouldn't judge me. I got a fish. He judges me.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick twist creates surprise and moderate laugh.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 91,
+    "text": "The vet asked what my dog's diet was. I said, 'Kibble, mostly, plus whatever falls on the floor.' The dog nodded.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist with the dog's nod creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 92,
+    "text": "Laundry day is just a reminder that I own way more clothes than I'm willing to fold.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable observation with a clear and surprising twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 93,
+    "text": "I separated my laundry into lights, darks, and 'I'll wear it anyway.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable humor with a clear and unexpected twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 94,
+    "text": "I bought a pack of identical socks so a missing one wouldn't matter. The dryer took that personally.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 95,
+    "text": "The dryer ate one sock and then looked at me like it wanted a thank-you note.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising and silly, with a clear and relatable punchline.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 96,
+    "text": "I cleaned my room by moving the pile from the floor to the bed. That's not cleaning, that's a relocation.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever twist, but somewhat predictable and dry",
+    "label": "Solid snort"
+  },
+  {
+    "id": 97,
+    "text": "I don't have a cleaning schedule. I have a 'someone is coming over' schedule.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever, relatable, but not laugh-out-loud surprising",
+    "label": "Solid snort"
+  },
+  {
+    "id": 98,
+    "text": "I love sleep. It's the only thing that lets me escape my problems and the only thing I can't do when I have problems.",
+    "score": 6,
+    "verdict": "mild",
+    "note": "Mildly amusing, but somewhat obvious paradox",
+    "label": "Mild smirk"
+  },
+  {
+    "id": 99,
+    "text": "I told myself I'd go to bed early, and then my phone said, 'Let me just show you one more thing.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable scenario with unexpected twist and clear punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 100,
+    "text": "I don't hate mornings. I hate the part where I have to be awake.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever twist, but somewhat predictable and relatable complaint",
+    "label": "Solid snort"
+  },
+  {
+    "id": 101,
+    "text": "My alarm clock and I have an agreement: it rings, I ignore it, and we both pretend we tried.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common morning struggle, unexpected agreement payoff",
+    "label": "Solid snort"
+  },
+  {
+    "id": 102,
+    "text": "A nap is just a crime scene where the victim is your to-do list.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever and unexpected twist on a common concept",
+    "label": "Solid snort"
+  },
+  {
+    "id": 103,
+    "text": "I took a twenty-minute nap and woke up three hours later, so I'm basically a time traveler who lost his luggage.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 104,
+    "text": "I bought a sofa that converts into a bed. It converted my living room into a place where nobody wants to sit on the sofa.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected laugh.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 105,
+    "text": "The instruction manual said 'assembly is easy.' That's why I have a table that wobbles whenever I have an opinion.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever connection between assembly and personal conviction",
+    "label": "Solid snort"
+  },
+  {
+    "id": 106,
+    "text": "My phone dies at 20 percent, which is also how much patience I have left when someone says 'quick question.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 107,
+    "text": "I put my phone on Do Not Disturb, and my mom treated it like a personal challenge.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable situation with unexpected twist creates surprise and humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 108,
+    "text": "Our Wi-Fi password is so strong that even we can't remember it. It's our family's most secure secret.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Mildly amusing, relatable frustration with a common tech issue.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 109,
+    "text": "I turned off the Wi-Fi for one hour to see what would happen. My kids looked at me like I'd cancelled Christmas.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable scenario with a strong, unexpected reaction punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 110,
+    "text": "I spent two hours choosing a profile picture that says 'I don't care about profile pictures.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever self-aware irony with unexpected twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 111,
+    "text": "I don't post much. I just scroll through other people's lives and feel moderately bad about my living room.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable observation with a unexpected self-deprecating twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 112,
+    "text": "I asked an AI to write something funny. It gave me a list of reasons it wouldn't.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, clever twist on AI's limitations",
+    "label": "Solid snort"
+  },
+  {
+    "id": 113,
+    "text": "I told an AI to be funny. It replied with a pun and then apologized for the pun. I think it's human.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist on AI behavior creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 114,
+    "text": "I bought a robot vacuum. It's been stuck under the couch for a week, and I think it's happier there.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Mildly amusing, but somewhat predictable and silly",
+    "label": "Solid snort"
+  },
+  {
+    "id": 115,
+    "text": "I asked my robot vacuum to clean the kitchen. It went straight to the couch and took a nap. It's basically a teenager.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable comparison with unexpected robot vacuum behavior",
+    "label": "Solid snort"
+  },
+  {
+    "id": 116,
+    "text": "I only play games on 'easy' because I have nothing to prove and a lot of pride.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Self-deprecation and unexpected twist create a solid chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 117,
+    "text": "I told my mom I'd pause my online game. She said, 'You can't pause an online game.' I said, 'Not with that attitude.'",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever comeback, but somewhat predictable and cheesy",
+    "label": "Solid snort"
+  },
+  {
+    "id": 118,
+    "text": "I spent more time choosing something to watch than watching it. The best part was avoiding a bad movie.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Relatable situation with a mildly amusing twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 119,
+    "text": "I read the whole plot of a show before watching it so I can spend the episodes feeling superior.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Mildly amusing, relatable, but not laugh-out-loud surprising",
+    "label": "Solid snort"
+  },
+  {
+    "id": 120,
+    "text": "I changed my password to something impossible to guess: 'I remember it.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on password memory problem",
+    "label": "Solid snort"
+  },
+  {
+    "id": 121,
+    "text": "My password is 'forgot my password.' When I forget it, the website says, 'Your password is incorrect.' I think it's mocking me.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable frustration with a clever twist at the end",
+    "label": "Solid snort"
+  },
+  {
+    "id": 122,
+    "text": "My family group chat has three rules: no politics, no baby photos, and no talking about the rules.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever self-aware twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 123,
+    "text": "I was accidentally removed from a group chat. I asked to be added back, and now I'm in a group chat called 'Why did we remove you?'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Clever twist creates unexpected and delightful surprise",
+    "label": "Certified killer"
+  },
+  {
+    "id": 124,
+    "text": "I bought a T-shirt online that said 'true to size.' It fit my houseplant perfectly.",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Clever twist creates unexpected and ridiculous scenario.",
+    "label": "Certified killer"
+  },
+  {
+    "id": 125,
+    "text": "I added $80 of stuff to my cart to get free shipping, then paid $12 for shipping to avoid the $80.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever absurdity sparks surprise and chuckle.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 126,
+    "text": "I told the airline I was flexible, so they moved my flight from Tuesday to 'eventually.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on flexible travel plans, unexpected punch.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 127,
+    "text": "I travel light: one bag, one book, and a strong sense of regret.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on travel phrase, unexpected regret adds humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 128,
+    "text": "I honked at the car in front of me, and the driver got out. I said, 'I was just saying hi!' He said, 'You were saying hi for three minutes.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 129,
+    "text": "I got stuck in traffic behind a sign that said 'We're not blocking traffic, we're traffic.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever sign plays on traffic frustration effectively",
+    "label": "Solid snort"
+  },
+  {
+    "id": 130,
+    "text": "I'm a great driver when no one else is on the road. The problem is the people.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable self-deprecation with a clear and surprising twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 131,
+    "text": "My GPS told me to turn right, so I did. Now I'm in a lake. It says, 'Recalculating.'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Quick, unexpected twist creates surprise and laughter",
+    "label": "Certified killer"
+  },
+  {
+    "id": 132,
+    "text": "I parallel parked perfectly once, but nobody saw it, so it doesn't count.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common parking experience surprises with unexpected spin.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 133,
+    "text": "I asked for a window seat, an aisle seat, and a seat next to nobody. I got the middle seat next to a man who sneezed in my direction.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Well-crafted joke with unexpected twist and relatable frustration",
+    "label": "Solid snort"
+  },
+  {
+    "id": 134,
+    "text": "I always arrive at the airport three hours early so I can spend them looking for the bathroom.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable frustration with a unexpected twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 135,
+    "text": "The hotel room was so small the 'Do Not Disturb' sign was just a sticky note that said 'Please.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected and amusing situation.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 136,
+    "text": "I asked the hotel clerk if the room had a view. He said, 'Yes, of the hallway.' I said, 'I'll take it. I love drama.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 137,
+    "text": "I asked the waiter for a table by the window. He said, 'Sorry, all our tables are by the floor.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, clever twist on common phrase, likely to elicit chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 138,
+    "text": "The menu said 'homemade,' which made me wonder who lives in the kitchen.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common restaurant claim, fairly unexpected",
+    "label": "Solid snort"
+  },
+  {
+    "id": 139,
+    "text": "I asked the waiter how spicy the curry was. He said, 'It's not bad.' He was sweating.",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Great misdirection and unexpected visual punch",
+    "label": "Certified killer"
+  },
+  {
+    "id": 140,
+    "text": "I've been in this waiting room so long I've started thinking of the magazines as old friends and the chair as family.",
+    "score": 6,
+    "verdict": "mild",
+    "note": "Mildly relatable, but not laugh-out-loud funny",
+    "label": "Mild smirk"
+  },
+  {
+    "id": 141,
+    "text": "The doctor's office had a sign that said 'Please check in at the desk.' I checked in, and the desk said, 'Have a seat.' We're basically dating.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 142,
+    "text": "I met my neighbor in the elevator, and we both pretended to check our phones. He didn't have a phone. I think he was checking his hand.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected and silly image.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 143,
+    "text": "The elevator small talk was going great until someone asked, 'So, what do you do?' and the doors opened too soon.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common elevator conversation experience",
+    "label": "Solid snort"
+  },
+  {
+    "id": 144,
+    "text": "The weather report said 20 percent chance of rain, so I brought an umbrella. It rained the other 80 percent just to prove a point.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on expected outcome creates surprise and delight",
+    "label": "Solid snort"
+  },
+  {
+    "id": 145,
+    "text": "I checked the weather before leaving the house. The app said 'cloudy,' so I brought a coat and a sense of betrayal.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Unexpected twist creates surprise and moderate laugh.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 146,
+    "text": "The bus was so late that the driver apologized. I said, 'That's okay, I had time to rethink all my choices.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 147,
+    "text": "I gave up my seat on the subway to a woman carrying a toddler. The toddler gave me a look that said, 'You'll regret this.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist with unexpected toddler attitude",
+    "label": "Solid snort"
+  },
+  {
+    "id": 148,
+    "text": "I'm at the age where I bend down to pick something up and make a plan for how to get back up.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable and unexpected twist creates a chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 149,
+    "text": "I'm at the age where I make a noise getting up and another noise sitting down. My body has a soundtrack.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable and vivid, likely to elicit a chuckle from most adults",
+    "label": "Solid snort"
+  },
+  {
+    "id": 150,
+    "text": "I did ten push-ups today. Well, I thought about doing ten push-ups, which is basically the same thing if you count mental effort.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Mildly amusing, but somewhat predictable self-deprecation",
+    "label": "Solid snort"
+  },
+  {
+    "id": 151,
+    "text": "My fitness tracker says I walked 10,000 steps today. Most of them were looking for my other shoe.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected laugh.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 152,
+    "text": "I went to the gym and paid for a year in advance. I've been once, so technically I'm a very generous donor.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on words creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 153,
+    "text": "My gym's slogan is 'No excuses.' I took one look at the stairs and said, 'Actually, I have several.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, relatable twist on a common gym experience",
+    "label": "Solid snort"
+  },
+  {
+    "id": 154,
+    "text": "The doctor asked if I exercise. I said, 'I walk to the fridge.' He said, 'That's not exercise.' I said, 'Then why am I out of breath?'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected laugh.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 155,
+    "text": "My doctor told me to take it easy. I said, 'I've been taking it easy for years. Where's my medal?'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist with a relatable situation and unexpected punch",
+    "label": "Solid snort"
+  },
+  {
+    "id": 156,
+    "text": "My dentist asked if I flossed. I said, 'Yes.' He asked how often. I said, 'Every time I have an appointment.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 157,
+    "text": "My dentist said I need to stop grinding my teeth. I said, 'Tell my boss.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 158,
+    "text": "My therapist said I should stop pretending everything is fine. That sounded like a lot of work.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 159,
+    "text": "I told my therapist I was afraid of being early. She said, 'So you're always late?' I said, 'Don't rush me.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist with unexpected second punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 160,
+    "text": "I have a memory like a steel trap. Unfortunately, I forgot where I buried it.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common phrase, unexpected and silly.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 161,
+    "text": "I finally remembered what I came into the kitchen for. Then I realized I was in the living room.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick twist creates unexpected surprise and humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 162,
+    "text": "I told everyone I didn't want a big deal for my birthday. They threw me a small surprise party with a medium deal.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on expectations, fairly unexpected and delightful",
+    "label": "Solid snort"
+  },
+  {
+    "id": 163,
+    "text": "I told everyone not to make a big deal of my birthday, then spent the whole day checking my phone to see who did.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever self-deprecation with unexpected twist creates humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 164,
+    "text": "I told my barber I wanted 'something different.' He gave me a haircut that made me look like I'd lost a bet.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected and amusing visual image",
+    "label": "Solid snort"
+  },
+  {
+    "id": 165,
+    "text": "The barber asked how I wanted my hair cut. I said, 'Good.' He said, 'I'm not a magician.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick and clever twist on a mundane conversation",
+    "label": "Solid snort"
+  },
+  {
+    "id": 166,
+    "text": "My closet is full of clothes I'm going to fit into again someday. It's basically a museum of optimistic fabric.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever comparison creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 167,
+    "text": "My fashion philosophy is simple: if I wore it yesterday, it's vintage today.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever play on words, mildly amusing but not laugh-out-loud funny",
+    "label": "Solid snort"
+  },
+  {
+    "id": 168,
+    "text": "The movie trailer showed the whole plot, so I saved $15 and replayed it in my head.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common movie trailer frustration",
+    "label": "Solid snort"
+  },
+  {
+    "id": 169,
+    "text": "I always cry at the same part of every movie: the credits, when I realize I paid to be that confused.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a relatable movie experience",
+    "label": "Solid snort"
+  },
+  {
+    "id": 170,
+    "text": "I sing in the shower because the acoustics make me sound amazing. The neighbors think I'm either gifted or dying.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 171,
+    "text": "The song said 'You can't touch this,' so I touched it. Now I'm banned from the radio station.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a familiar song lyric, unexpected consequence",
+    "label": "Solid snort"
+  },
+  {
+    "id": 172,
+    "text": "I read a book about procrastination. It took me six months to finish the first chapter.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Mildly amusing, but somewhat predictable and overused concept",
+    "label": "Solid snort"
+  },
+  {
+    "id": 173,
+    "text": "I have a bookshelf full of books I'm going to read someday. It's more of a museum of good intentions.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever comparison, but somewhat familiar concept",
+    "label": "Solid snort"
+  },
+  {
+    "id": 174,
+    "text": "I went to the museum and saw a blank canvas. I said, 'I could do that.' The guard said, 'You're not allowed to.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a familiar situation, unexpected punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 175,
+    "text": "My kid drew a picture of the family, and everyone had six fingers. I said, 'Why six?' He said, 'That's how many I could fit.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever and unexpected twist creates surprise and delight",
+    "label": "Solid snort"
+  },
+  {
+    "id": 176,
+    "text": "I'm not athletic, but I'm great at watching other people be athletic while eating nachos.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable humor with a clear and unexpected twist",
+    "label": "Solid snort"
+  },
+  {
+    "id": 177,
+    "text": "I tried watching a soccer match; the score was 1–0 and the game lasted ninety minutes. That's a lot of work for one number.",
+    "score": 6,
+    "verdict": "mild",
+    "note": "Mildly amusing, but somewhat obvious and predictable",
+    "label": "Mild smirk"
+  },
+  {
+    "id": 178,
+    "text": "The holiday card said 'We're so blessed.' It was signed by the family dog.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 179,
+    "text": "I put up the holiday lights in November. It's February, and they're still up. I call it 'festive laziness.'",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Mildly amusing, relatable situation, and clever phrase",
+    "label": "Solid snort"
+  },
+  {
+    "id": 180,
+    "text": "Summer is the only time of year when I'm too hot to be productive and too cold in every store I walk into.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Relatable observation with unexpected twist, likely to elicit a chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 181,
+    "text": "I told my kids to play outside. They said, 'It's too hot.' I said, 'When I was a kid, we didn't have air conditioning.' They said, 'We know. You tell us every summer.'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Relatable, unexpected twist with a strong punchline",
+    "label": "Certified killer"
+  },
+  {
+    "id": 182,
+    "text": "I always plan to do big things on the weekend. Then Saturday comes, and my couch gives me a look.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Relatable and unexpected twist with a clear punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 183,
+    "text": "On Saturday I planned to do nothing. I only got halfway through, so I had to finish the rest on Sunday.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever twist on procrastination, mildly amusing",
+    "label": "Solid snort"
+  },
+  {
+    "id": 184,
+    "text": "We played Monopoly and my brother flipped the board. I said, 'That's not how you become a landlord.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common phrase, unexpected punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 185,
+    "text": "My family plays board games for fun. The winner gets bragging rights, and the loser gets a lifetime of 'remember when you lost?'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common game night experience",
+    "label": "Solid snort"
+  },
+  {
+    "id": 186,
+    "text": "I started a podcast where I read my out-of-office replies in a serious voice. It's called 'Sorry for the Delay.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever concept with unexpected twist and clear punchline",
+    "label": "Solid snort"
+  },
+  {
+    "id": 187,
+    "text": "I listen to podcasts at 1.5x speed so I can finish them faster and forget them sooner.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a common habit with unexpected benefit.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 188,
+    "text": "I saw a squirrel on my bird feeder. I said, 'That's for birds.' He said, 'I'm a bird with a gym membership.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, clever twist with unexpected character response",
+    "label": "Solid snort"
+  },
+  {
+    "id": 189,
+    "text": "A duck crossed the road. I said, 'Why?' It said, 'I don't have to explain myself to you.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist on a classic joke, fairly unexpected response",
+    "label": "Solid snort"
+  },
+  {
+    "id": 190,
+    "text": "The T-Rex couldn't clap, which is why he never came to my birthday party. I don't hold it against him; it's just sad.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on a relatable situation with unexpected sadness",
+    "label": "Solid snort"
+  },
+  {
+    "id": 191,
+    "text": "I asked a dinosaur why he was always angry. He said, 'Because everyone keeps calling me names and I forget them.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on common anger issue, unexpected dinosaur spin.",
+    "label": "Solid snort"
+  },
+  {
+    "id": 192,
+    "text": "Aliens have been visiting Earth for thousands of years and never once stopped for a photo. Honestly, very rude.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Mildly amusing, but somewhat predictable twist on alien cliché",
+    "label": "Solid snort"
+  },
+  {
+    "id": 193,
+    "text": "I asked an alien why he came to Earth. He said he was looking for intelligent life, then he looked at me and said, 'Keep looking.'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Quick, unexpected twist creates surprise and humor",
+    "label": "Certified killer"
+  },
+  {
+    "id": 194,
+    "text": "My house is haunted, but the ghost is lazy. All he does is open the cabinets and leave them.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Mildly amusing, but somewhat predictable and silly",
+    "label": "Solid snort"
+  },
+  {
+    "id": 195,
+    "text": "I told the ghost he could stay one more night if he paid rent. Now he haunts the landlord.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist with unexpected victim, likely to elicit a chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 196,
+    "text": "My superpower is making a whole pizza disappear. I don't have a cool name yet.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Simple, relatable, and playfully unexpected twist on superpowers",
+    "label": "Solid snort"
+  },
+  {
+    "id": 197,
+    "text": "I asked Superman to help me move. He said he was busy that day. I said, 'You can fly.' He said, 'Yes, but I can't lift boxes.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, clever twist on Superman's abilities",
+    "label": "Solid snort"
+  },
+  {
+    "id": 198,
+    "text": "The villain tied me to the train tracks and then asked if I was okay. I think he's lonely.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Surprising twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 199,
+    "text": "My villain origin story started when someone ate my labeled yogurt.",
+    "score": 6,
+    "verdict": "mild",
+    "note": "Mildly amusing, but somewhat predictable and silly premise",
+    "label": "Mild smirk"
+  },
+  {
+    "id": 200,
+    "text": "I built a time machine, but I didn't have time to test it.",
+    "score": 7,
+    "verdict": "solid",
+    "note": "Clever play on words, but somewhat predictable",
+    "label": "Solid snort"
+  },
+  {
+    "id": 201,
+    "text": "I went back in time to warn myself about the time machine. I was too busy building it to listen.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist creates unexpected humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 202,
+    "text": "The magician said, 'Pick a card.' I picked up the whole deck and handed it to him. He said, 'That's not how it works.' I said, 'Then why did you let me pick?'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Clever twist with unexpected turn and strong punchline",
+    "label": "Certified killer"
+  },
+  {
+    "id": 203,
+    "text": "I bought a disappearing ink pen. I can't remember where I put it, but I'm sure it's around here somewhere.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever play on situation and product, likely to elicit a chuckle",
+    "label": "Solid snort"
+  },
+  {
+    "id": 204,
+    "text": "The zombie apocalypse would be fine if the zombies just wanted to borrow a cup of sugar. But they want brains. I don't have those.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist on zombie apocalypse, relatable homeowner situation",
+    "label": "Solid snort"
+  },
+  {
+    "id": 205,
+    "text": "I told the zombie he could have my brain. He said, 'I'm on a diet.'",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Quick, unexpected twist creates surprise and humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 206,
+    "text": "I asked the dragon to stop burning my toast. He said, 'I'm not burning it, I'm adding flavor.' The toast was charcoal.",
+    "score": 8,
+    "verdict": "solid",
+    "note": "Clever twist with unexpected dark humor",
+    "label": "Solid snort"
+  },
+  {
+    "id": 207,
+    "text": "The dragon said he was a vegetarian. I said, 'You breathe fire.' He said, 'I don't swallow.'",
+    "score": 9,
+    "verdict": "killer",
+    "note": "Quick, clever, and unexpected twist creates surprise and delight.",
+    "label": "Certified killer"
+  }
+]

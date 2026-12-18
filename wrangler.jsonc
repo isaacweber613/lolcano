@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "lolcano",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/j/*"],
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lolcano-db",
+      "database_id": "5d7eb1b5-7646-4d0d-bf3c-6fbc0f055c34"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "SITE_URL": "https://lolcano.ynbsd6242.workers.dev"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

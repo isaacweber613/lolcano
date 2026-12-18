@@ -1,0 +1,3796 @@
+{
+  "generatedAt": "2026-12-18T04:47:54.438Z",
+  "count": 207,
+  "categories": 1101,
+  "topics": [
+    {
+      "slug": "work",
+      "name": "Work",
+      "emoji": "💼",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "meetings",
+      "name": "Meetings",
+      "emoji": "📅",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "bosses",
+      "name": "Bosses",
+      "emoji": "🫠",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "office-life",
+      "name": "Office Life",
+      "emoji": "🏢",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "emails",
+      "name": "Emails",
+      "emoji": "📧",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "job-interviews",
+      "name": "Job Interviews",
+      "emoji": "🤝",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "money",
+      "name": "Money",
+      "emoji": "💸",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "taxes",
+      "name": "Taxes",
+      "emoji": "🧾",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "shopping",
+      "name": "Shopping",
+      "emoji": "🛒",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "side-hustles",
+      "name": "Side Hustles",
+      "emoji": "🌙",
+      "universe": "Work & Money"
+    },
+    {
+      "slug": "school",
+      "name": "School",
+      "emoji": "🏫",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "homework",
+      "name": "Homework",
+      "emoji": "📓",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "teachers",
+      "name": "Teachers",
+      "emoji": "🍎",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "exams",
+      "name": "Exams",
+      "emoji": "📝",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "college",
+      "name": "College",
+      "emoji": "🎓",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "kids",
+      "name": "Kids",
+      "emoji": "🧒",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "parenting",
+      "name": "Parenting",
+      "emoji": "👨‍👩‍👧",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "siblings",
+      "name": "Siblings",
+      "emoji": "🧩",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "childhood",
+      "name": "Childhood",
+      "emoji": "🪁",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "recess",
+      "name": "Recess",
+      "emoji": "⚽",
+      "universe": "School & Growing Up"
+    },
+    {
+      "slug": "dating",
+      "name": "Dating",
+      "emoji": "💘",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "marriage",
+      "name": "Marriage",
+      "emoji": "💍",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "crushes",
+      "name": "Crushes",
+      "emoji": "😍",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "breakups",
+      "name": "Breakups",
+      "emoji": "💔",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "weddings",
+      "name": "Weddings",
+      "emoji": "🎊",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "friendship",
+      "name": "Friendship",
+      "emoji": "🫂",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "neighbors",
+      "name": "Neighbors",
+      "emoji": "🏡",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "roommates",
+      "name": "Roommates",
+      "emoji": "🛋️",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "family",
+      "name": "Family",
+      "emoji": "👪",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "small-talk",
+      "name": "Small Talk",
+      "emoji": "💬",
+      "universe": "Love & People"
+    },
+    {
+      "slug": "coffee",
+      "name": "Coffee",
+      "emoji": "☕",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "tea",
+      "name": "Tea",
+      "emoji": "🫖",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "pizza",
+      "name": "Pizza",
+      "emoji": "🍕",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "tacos",
+      "name": "Tacos",
+      "emoji": "🌮",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "snacks",
+      "name": "Snacks",
+      "emoji": "🍿",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "breakfast",
+      "name": "Breakfast",
+      "emoji": "🍳",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "cooking",
+      "name": "Cooking",
+      "emoji": "🧑‍🍳",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "groceries",
+      "name": "Groceries",
+      "emoji": "🛍️",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "diets",
+      "name": "Diets",
+      "emoji": "🥗",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "desserts",
+      "name": "Desserts",
+      "emoji": "🍰",
+      "universe": "Food & Drink"
+    },
+    {
+      "slug": "dogs",
+      "name": "Dogs",
+      "emoji": "🐶",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "cats",
+      "name": "Cats",
+      "emoji": "🐱",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "pets",
+      "name": "Pets",
+      "emoji": "🐹",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "laundry",
+      "name": "Laundry",
+      "emoji": "🧺",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "socks",
+      "name": "Socks",
+      "emoji": "🧦",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "cleaning",
+      "name": "Cleaning",
+      "emoji": "🧽",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "sleep",
+      "name": "Sleep",
+      "emoji": "😴",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "mornings",
+      "name": "Mornings",
+      "emoji": "🌅",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "naps",
+      "name": "Naps",
+      "emoji": "🛌",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "furniture",
+      "name": "Furniture",
+      "emoji": "🪑",
+      "universe": "Home & Pets"
+    },
+    {
+      "slug": "phones",
+      "name": "Phones",
+      "emoji": "📱",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "wifi",
+      "name": "Wi-Fi",
+      "emoji": "📶",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "social-media",
+      "name": "Social Media",
+      "emoji": "💬",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "ai",
+      "name": "AI",
+      "emoji": "🤖",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "robots",
+      "name": "Robots",
+      "emoji": "🦾",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "gaming",
+      "name": "Gaming",
+      "emoji": "🎮",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "streaming",
+      "name": "Streaming",
+      "emoji": "📺",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "passwords",
+      "name": "Passwords",
+      "emoji": "🔐",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "group-chats",
+      "name": "Group Chats",
+      "emoji": "👥",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "online-shopping",
+      "name": "Online Shopping",
+      "emoji": "📦",
+      "universe": "Tech & Internet"
+    },
+    {
+      "slug": "travel",
+      "name": "Travel",
+      "emoji": "🧳",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "traffic",
+      "name": "Traffic",
+      "emoji": "🚗",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "driving",
+      "name": "Driving",
+      "emoji": "🛞",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "flying",
+      "name": "Flying",
+      "emoji": "✈️",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "hotels",
+      "name": "Hotels",
+      "emoji": "🏨",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "restaurants",
+      "name": "Restaurants",
+      "emoji": "🍽️",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "waiting-rooms",
+      "name": "Waiting Rooms",
+      "emoji": "🪑",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "elevators",
+      "name": "Elevators",
+      "emoji": "🛗",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "weather",
+      "name": "Weather",
+      "emoji": "🌦️",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "public-transit",
+      "name": "Public Transit",
+      "emoji": "🚌",
+      "universe": "Out & About"
+    },
+    {
+      "slug": "aging",
+      "name": "Aging",
+      "emoji": "👴",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "fitness",
+      "name": "Fitness",
+      "emoji": "💪",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "gym",
+      "name": "Gym",
+      "emoji": "🏋️",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "doctors",
+      "name": "Doctors",
+      "emoji": "🩺",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "dentists",
+      "name": "Dentists",
+      "emoji": "🦷",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "therapy",
+      "name": "Therapy",
+      "emoji": "🛋️",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "memory",
+      "name": "Memory",
+      "emoji": "🧠",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "birthdays",
+      "name": "Birthdays",
+      "emoji": "🎂",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "haircuts",
+      "name": "Haircuts",
+      "emoji": "💈",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "fashion",
+      "name": "Fashion",
+      "emoji": "👕",
+      "universe": "Body & Mind"
+    },
+    {
+      "slug": "movies",
+      "name": "Movies",
+      "emoji": "🎬",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "music",
+      "name": "Music",
+      "emoji": "🎵",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "books",
+      "name": "Books",
+      "emoji": "📚",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "art",
+      "name": "Art",
+      "emoji": "🎨",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "sports",
+      "name": "Sports",
+      "emoji": "🏆",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "holidays",
+      "name": "Holidays",
+      "emoji": "🎄",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "summer",
+      "name": "Summer",
+      "emoji": "☀️",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "weekends",
+      "name": "Weekends",
+      "emoji": "🛋️",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "board-games",
+      "name": "Board Games",
+      "emoji": "🎲",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "podcasts",
+      "name": "Podcasts",
+      "emoji": "🎙️",
+      "universe": "Culture & Fun"
+    },
+    {
+      "slug": "animals",
+      "name": "Animals",
+      "emoji": "🦊",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "dinosaurs",
+      "name": "Dinosaurs",
+      "emoji": "🦕",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "aliens",
+      "name": "Aliens",
+      "emoji": "👽",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "ghosts",
+      "name": "Ghosts",
+      "emoji": "👻",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "superheroes",
+      "name": "Superheroes",
+      "emoji": "🦸",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "villains",
+      "name": "Villains",
+      "emoji": "😈",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "time-travel",
+      "name": "Time Travel",
+      "emoji": "⏳",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "magic",
+      "name": "Magic",
+      "emoji": "🪄",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "zombies",
+      "name": "Zombies",
+      "emoji": "🧟",
+      "universe": "Wild & Weird"
+    },
+    {
+      "slug": "dragons",
+      "name": "Dragons",
+      "emoji": "🐉",
+      "universe": "Wild & Weird"
+    }
+  ],
+  "vibes": [
+    {
+      "slug": "clean",
+      "name": "Clean",
+      "emoji": "✨",
+      "description": "Safe for the group chat, the boss, and your grandmother."
+    },
+    {
+      "slug": "relatable",
+      "name": "Relatable",
+      "emoji": "🙃",
+      "description": "Painfully true one-liners about everyday life."
+    },
+    {
+      "slug": "absurd",
+      "name": "Absurd",
+      "emoji": "🤪",
+      "description": "One-liners that take a hard left turn into nonsense."
+    },
+    {
+      "slug": "wholesome",
+      "name": "Wholesome",
+      "emoji": "🫶",
+      "description": "Sweet, warm, and still actually funny."
+    },
+    {
+      "slug": "weird",
+      "name": "Weird",
+      "emoji": "👽",
+      "description": "Strange little jokes for strange little brains."
+    },
+    {
+      "slug": "dark",
+      "name": "Dark-ish",
+      "emoji": "🌑",
+      "description": "A little bit wicked, never actually mean."
+    },
+    {
+      "slug": "short",
+      "name": "Short",
+      "emoji": "⚡",
+      "description": "One breath, one line, one snort."
+    },
+    {
+      "slug": "kids",
+      "name": "For Kids",
+      "emoji": "🧒",
+      "description": "Silly, clean one-liners that land with the playground crowd."
+    },
+    {
+      "slug": "punny",
+      "name": "Punny",
+      "emoji": "🎲",
+      "description": "Wordplay that makes you groan and then laugh anyway."
+    },
+    {
+      "slug": "clever",
+      "name": "Clever",
+      "emoji": "🧠",
+      "description": "Tight twists and second-look logic for quick brains."
+    }
+  ],
+  "jokes": [
+    {
+      "id": 1,
+      "text": "My last boss said I was the most organized person he'd ever fired.",
+      "norm": "my last boss said i was the most organized person he d ever fired",
+      "topics": [
+        "work",
+        "bosses"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 66
+    },
+    {
+      "id": 2,
+      "text": "My job is secure. Nobody else wants it.",
+      "norm": "my job is secure nobody else wants it",
+      "topics": [
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 39
+    },
+    {
+      "id": 3,
+      "text": "I don't have a job. I have a place I go to be ignored for eight hours.",
+      "norm": "i don t have a job i have a place i go to be ignored for eight hours",
+      "topics": [
+        "work",
+        "office-life"
+      ],
+      "vibes": [
+        "relatable",
+        "dark",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 70
+    },
+    {
+      "id": 4,
+      "text": "The best part of working from home is that my commute is a hallway, and I'm still late.",
+      "norm": "the best part of working from home is that my commute is a hallway and i m still late",
+      "topics": [
+        "office-life",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 87
+    },
+    {
+      "id": 5,
+      "text": "This meeting could have been an email. The email could have been a nap.",
+      "norm": "this meeting could have been an email the email could have been a nap",
+      "topics": [
+        "meetings",
+        "work",
+        "naps"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 71
+    },
+    {
+      "id": 6,
+      "text": "I was told to think outside the box, so I left the meeting and went to the beach.",
+      "norm": "i was told to think outside the box so i left the meeting and went to the beach",
+      "topics": [
+        "meetings",
+        "work"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 81
+    },
+    {
+      "id": 7,
+      "text": "My boss told me to give 110 percent, so I gave 100 percent twice.",
+      "norm": "my boss told me to give 110 percent so i gave 100 percent twice",
+      "topics": [
+        "bosses",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 65
+    },
+    {
+      "id": 8,
+      "text": "My boss said, 'We're like a family here.' So I asked for my allowance and got sent to HR.",
+      "norm": "my boss said we re like a family here so i asked for my allowance and got sent to hr",
+      "topics": [
+        "bosses",
+        "work",
+        "family"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 89
+    },
+    {
+      "id": 9,
+      "text": "Our office fridge has a 'clean me' sign that's been there so long it has its own parking spot.",
+      "norm": "our office fridge has a clean me sign that s been there so long it has its own parking spot",
+      "topics": [
+        "office-life",
+        "cleaning"
+      ],
+      "vibes": [
+        "relatable",
+        "weird",
+        "clean"
+      ],
+      "chars": 94
+    },
+    {
+      "id": 10,
+      "text": "I brought a plant to my desk to make the office feel more alive. It's now the only thing that gets watered.",
+      "norm": "i brought a plant to my desk to make the office feel more alive it s now the only thing that gets watered",
+      "topics": [
+        "office-life",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 107
+    },
+    {
+      "id": 11,
+      "text": "I spent ten minutes proofreading an email so I'd sound smart, then sent it to the wrong Rachel.",
+      "norm": "i spent ten minutes proofreading an email so i d sound smart then sent it to the wrong rachel",
+      "topics": [
+        "emails",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 95
+    },
+    {
+      "id": 12,
+      "text": "My inbox is at zero. I archived everything without reading it and called it aggressive optimism.",
+      "norm": "my inbox is at zero i archived everything without reading it and called it aggressive optimism",
+      "topics": [
+        "emails",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 96
+    },
+    {
+      "id": 13,
+      "text": "They asked where I see myself in five years, so I said, 'Probably answering this question.'",
+      "norm": "they asked where i see myself in five years so i said probably answering this question",
+      "topics": [
+        "job-interviews",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 91
+    },
+    {
+      "id": 14,
+      "text": "I said my biggest weakness was honesty. They said that wasn't a weakness. I said, 'I know. I was lying.'",
+      "norm": "i said my biggest weakness was honesty they said that wasn t a weakness i said i know i was lying",
+      "topics": [
+        "job-interviews",
+        "work"
+      ],
+      "vibes": [
+        "clever",
+        "clean"
+      ],
+      "chars": 104
+    },
+    {
+      "id": 15,
+      "text": "They say money talks. Mine only says goodbye.",
+      "norm": "they say money talks mine only says goodbye",
+      "topics": [
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 45
+    },
+    {
+      "id": 16,
+      "text": "I'm not broke. I'm living in an expensive fantasy where I can afford things.",
+      "norm": "i m not broke i m living in an expensive fantasy where i can afford things",
+      "topics": [
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 76
+    },
+    {
+      "id": 17,
+      "text": "I did my own taxes this year. The government was so impressed they offered to do them for me next year.",
+      "norm": "i did my own taxes this year the government was so impressed they offered to do them for me next year",
+      "topics": [
+        "taxes",
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 103
+    },
+    {
+      "id": 18,
+      "text": "Filing taxes is just telling the government how much you earned and then apologizing for it.",
+      "norm": "filing taxes is just telling the government how much you earned and then apologizing for it",
+      "topics": [
+        "taxes",
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 92
+    },
+    {
+      "id": 19,
+      "text": "I went to the store for milk and came back with $87 of snacks and no milk.",
+      "norm": "i went to the store for milk and came back with 87 of snacks and no milk",
+      "topics": [
+        "shopping",
+        "snacks",
+        "groceries"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 74
+    },
+    {
+      "id": 20,
+      "text": "I don't need a shopping list. I have a vague feeling of superiority and a full cart.",
+      "norm": "i don t need a shopping list i have a vague feeling of superiority and a full cart",
+      "topics": [
+        "shopping"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 84
+    },
+    {
+      "id": 21,
+      "text": "I bought a reusable shopping bag for the environment. I've forgotten it every single time for four years.",
+      "norm": "i bought a reusable shopping bag for the environment i ve forgotten it every single time for four years",
+      "topics": [
+        "shopping",
+        "groceries"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 105
+    },
+    {
+      "id": 22,
+      "text": "My side hustle is looking for a main hustle.",
+      "norm": "my side hustle is looking for a main hustle",
+      "topics": [
+        "side-hustles",
+        "money",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 44
+    },
+    {
+      "id": 23,
+      "text": "I tried to sell my old stuff online. So far I've sold one thing to my mom, and she wants a refund.",
+      "norm": "i tried to sell my old stuff online so far i ve sold one thing to my mom and she wants a refund",
+      "topics": [
+        "side-hustles",
+        "online-shopping",
+        "family"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 98
+    },
+    {
+      "id": 24,
+      "text": "My teacher said I had potential. I used it to get out of trouble.",
+      "norm": "my teacher said i had potential i used it to get out of trouble",
+      "topics": [
+        "school",
+        "teachers"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 65
+    },
+    {
+      "id": 25,
+      "text": "School taught me that the loudest person in the group project is usually the one who didn't do the project.",
+      "norm": "school taught me that the loudest person in the group project is usually the one who didn t do the project",
+      "topics": [
+        "school",
+        "college"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 107
+    },
+    {
+      "id": 26,
+      "text": "I was in charge of the class hamster for two days, and I only lost him once.",
+      "norm": "i was in charge of the class hamster for two days and i only lost him once",
+      "topics": [
+        "school",
+        "recess",
+        "animals"
+      ],
+      "vibes": [
+        "relatable",
+        "weird",
+        "clean",
+        "short"
+      ],
+      "chars": 76
+    },
+    {
+      "id": 27,
+      "text": "My dog ate my homework, so I ate his. Now we're both failing.",
+      "norm": "my dog ate my homework so i ate his now we re both failing",
+      "topics": [
+        "homework",
+        "dogs",
+        "parenting"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 61
+    },
+    {
+      "id": 28,
+      "text": "I finished my homework in five minutes. My teacher said it looked like it took five minutes.",
+      "norm": "i finished my homework in five minutes my teacher said it looked like it took five minutes",
+      "topics": [
+        "homework",
+        "teachers"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 92
+    },
+    {
+      "id": 29,
+      "text": "I told my teacher I forgot my homework. She said I forgot it yesterday. I said, 'I know. I was hoping you'd forget too.'",
+      "norm": "i told my teacher i forgot my homework she said i forgot it yesterday i said i know i was hoping you d forget too",
+      "topics": [
+        "teachers",
+        "homework"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 120
+    },
+    {
+      "id": 30,
+      "text": "My teacher told me to stop talking, so I started thinking out loud. She said, 'Think quieter.'",
+      "norm": "my teacher told me to stop talking so i started thinking out loud she said think quieter",
+      "topics": [
+        "teachers",
+        "school"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 94
+    },
+    {
+      "id": 31,
+      "text": "I went into the exam knowing everything. Then they handed out the questions.",
+      "norm": "i went into the exam knowing everything then they handed out the questions",
+      "topics": [
+        "exams",
+        "school"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 76
+    },
+    {
+      "id": 32,
+      "text": "My teacher said the test wasn't a popularity contest, so I didn't vote for it.",
+      "norm": "my teacher said the test wasn t a popularity contest so i didn t vote for it",
+      "topics": [
+        "exams",
+        "teachers"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 78
+    },
+    {
+      "id": 33,
+      "text": "College taught me two things: how to write a cover letter and how to be poor with confidence.",
+      "norm": "college taught me two things how to write a cover letter and how to be poor with confidence",
+      "topics": [
+        "college",
+        "work",
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 93
+    },
+    {
+      "id": 34,
+      "text": "I graduated with honors. Mine were the ones that actually showed up.",
+      "norm": "i graduated with honors mine were the ones that actually showed up",
+      "topics": [
+        "college"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 68
+    },
+    {
+      "id": 35,
+      "text": "The only thing my kids listen to is the sound of me opening a bag of chips.",
+      "norm": "the only thing my kids listen to is the sound of me opening a bag of chips",
+      "topics": [
+        "kids",
+        "parenting",
+        "snacks"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean",
+        "short"
+      ],
+      "chars": 75
+    },
+    {
+      "id": 36,
+      "text": "I asked my son what he learned at school today. He said, 'Nothing.' Then he asked if he had to go tomorrow.",
+      "norm": "i asked my son what he learned at school today he said nothing then he asked if he had to go tomorrow",
+      "topics": [
+        "kids",
+        "school",
+        "parenting"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 107
+    },
+    {
+      "id": 37,
+      "text": "I told my kids I was going to count to three. They asked what happens at three. I said, 'I don't know, I've never gotten past two.'",
+      "norm": "i told my kids i was going to count to three they asked what happens at three i said i don t know i ve never gotten past two",
+      "topics": [
+        "parenting",
+        "kids"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 131
+    },
+    {
+      "id": 38,
+      "text": "My kid asked me what a synonym is. I said, 'It's a word that means the same as another word.' He said, 'Like bedtime and grounded?'",
+      "norm": "my kid asked me what a synonym is i said it s a word that means the same as another word he said like bedtime and grounded",
+      "topics": [
+        "parenting",
+        "kids",
+        "homework"
+      ],
+      "vibes": [
+        "clever",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 131
+    },
+    {
+      "id": 39,
+      "text": "My brother and I fought over the TV remote for ten years. Neither of us ever got to watch what we wanted.",
+      "norm": "my brother and i fought over the tv remote for ten years neither of us ever got to watch what we wanted",
+      "topics": [
+        "siblings",
+        "childhood"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 105
+    },
+    {
+      "id": 40,
+      "text": "My sister said I was adopted. I'd argue, but the family photos are starting to look suspicious.",
+      "norm": "my sister said i was adopted i d argue but the family photos are starting to look suspicious",
+      "topics": [
+        "siblings",
+        "family"
+      ],
+      "vibes": [
+        "weird",
+        "relatable",
+        "clean"
+      ],
+      "chars": 95
+    },
+    {
+      "id": 41,
+      "text": "When I was a kid, I thought having money meant having a wallet. I was right.",
+      "norm": "when i was a kid i thought having money meant having a wallet i was right",
+      "topics": [
+        "childhood",
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 76
+    },
+    {
+      "id": 42,
+      "text": "My mom told me swallowing a watermelon seed would grow a watermelon in my belly. I believed her until I wondered how I'd get the salt in.",
+      "norm": "my mom told me swallowing a watermelon seed would grow a watermelon in my belly i believed her until i wondered how i d get the salt in",
+      "topics": [
+        "childhood",
+        "family"
+      ],
+      "vibes": [
+        "wholesome",
+        "weird",
+        "clean"
+      ],
+      "chars": 137
+    },
+    {
+      "id": 43,
+      "text": "I was so fast at recess that I could get to the snack table before the bell finished ringing. I was not fast at anything else.",
+      "norm": "i was so fast at recess that i could get to the snack table before the bell finished ringing i was not fast at anything else",
+      "topics": [
+        "recess",
+        "school",
+        "snacks"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 126
+    },
+    {
+      "id": 44,
+      "text": "My best subject was recess. My report card said 'excellent at running' and 'needs improvement at coming back.'",
+      "norm": "my best subject was recess my report card said excellent at running and needs improvement at coming back",
+      "topics": [
+        "recess",
+        "school"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 110
+    },
+    {
+      "id": 45,
+      "text": "My dating profile says I'm easygoing. I've been trying to pick an answer about what I do for fun for three years.",
+      "norm": "my dating profile says i m easygoing i ve been trying to pick an answer about what i do for fun for three years",
+      "topics": [
+        "dating"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 113
+    },
+    {
+      "id": 46,
+      "text": "Online dating is just meeting people who are exactly as interesting as their profile picture.",
+      "norm": "online dating is just meeting people who are exactly as interesting as their profile picture",
+      "topics": [
+        "dating",
+        "social-media"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 93
+    },
+    {
+      "id": 47,
+      "text": "My wife asked if I'd still love her if she were a worm. I said of course. Now I'm worried she's planning something.",
+      "norm": "my wife asked if i d still love her if she were a worm i said of course now i m worried she s planning something",
+      "topics": [
+        "marriage",
+        "dating"
+      ],
+      "vibes": [
+        "relatable",
+        "weird",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 115
+    },
+    {
+      "id": 48,
+      "text": "My wife and I still finish each other's sentences. Usually with 'whatever you just said.'",
+      "norm": "my wife and i still finish each other s sentences usually with whatever you just said",
+      "topics": [
+        "marriage"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 89
+    },
+    {
+      "id": 49,
+      "text": "I had a crush on a girl in class, so I did the obvious thing and avoided eye contact for two years.",
+      "norm": "i had a crush on a girl in class so i did the obvious thing and avoided eye contact for two years",
+      "topics": [
+        "crushes",
+        "school",
+        "dating"
+      ],
+      "vibes": [
+        "relatable",
+        "clean"
+      ],
+      "chars": 99
+    },
+    {
+      "id": 50,
+      "text": "My crush asked for my number, and I panicked and gave her the pizza place's number. We're married now, and she still wonders why I answer the phone 'Luigi's.'",
+      "norm": "my crush asked for my number and i panicked and gave her the pizza place s number we re married now and she still wonders why i answer the phone luigi s",
+      "topics": [
+        "crushes",
+        "dating",
+        "pizza"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 158
+    },
+    {
+      "id": 51,
+      "text": "After my breakup, I swore I'd never love again. Then I saw a puppy.",
+      "norm": "after my breakup i swore i d never love again then i saw a puppy",
+      "topics": [
+        "breakups",
+        "dogs"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean",
+        "short"
+      ],
+      "chars": 67
+    },
+    {
+      "id": 52,
+      "text": "My ex and I agreed to stay friends. So far we've been doing great: we haven't spoken in a year.",
+      "norm": "my ex and i agreed to stay friends so far we ve been doing great we haven t spoken in a year",
+      "topics": [
+        "breakups"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 95
+    },
+    {
+      "id": 53,
+      "text": "My cousin's wedding cost $40,000, and the cake was gone before I got a slice. I'd like to speak to the groom.",
+      "norm": "my cousin s wedding cost 40 000 and the cake was gone before i got a slice i d like to speak to the groom",
+      "topics": [
+        "weddings",
+        "family",
+        "desserts"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 109
+    },
+    {
+      "id": 54,
+      "text": "I caught the bouquet at my friend's wedding and accidentally hit the bartender in the face. He said, 'I'm flattered, but I'm working.'",
+      "norm": "i caught the bouquet at my friend s wedding and accidentally hit the bartender in the face he said i m flattered but i m working",
+      "topics": [
+        "weddings",
+        "restaurants"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean"
+      ],
+      "chars": 134
+    },
+    {
+      "id": 55,
+      "text": "My best friend knows everything about me. That's why I'm legally required to keep being nice to her.",
+      "norm": "my best friend knows everything about me that s why i m legally required to keep being nice to her",
+      "topics": [
+        "friendship"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 100
+    },
+    {
+      "id": 56,
+      "text": "We've been best friends for twenty years. Our main bonding activity is saying 'we should hang out soon.'",
+      "norm": "we ve been best friends for twenty years our main bonding activity is saying we should hang out soon",
+      "topics": [
+        "friendship"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 104
+    },
+    {
+      "id": 57,
+      "text": "My neighbor mows his lawn at 7 a.m. I mow mine at 7:01 out of spite. It's the closest thing we have to a friendship.",
+      "norm": "my neighbor mows his lawn at 7 a m i mow mine at 7 01 out of spite it s the closest thing we have to a friendship",
+      "topics": [
+        "neighbors",
+        "weekends"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 116
+    },
+    {
+      "id": 58,
+      "text": "My neighbor's dog barks at me every morning. I've started waving, just to be polite.",
+      "norm": "my neighbor s dog barks at me every morning i ve started waving just to be polite",
+      "topics": [
+        "neighbors",
+        "dogs"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 84
+    },
+    {
+      "id": 59,
+      "text": "My roommate labeled all the food in the fridge. Then he labeled the air 'Mine.'",
+      "norm": "my roommate labeled all the food in the fridge then he labeled the air mine",
+      "topics": [
+        "roommates"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 79
+    },
+    {
+      "id": 60,
+      "text": "The dishes have been in our sink so long they've started applying for residency.",
+      "norm": "the dishes have been in our sink so long they ve started applying for residency",
+      "topics": [
+        "roommates",
+        "cleaning"
+      ],
+      "vibes": [
+        "relatable",
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 80
+    },
+    {
+      "id": 61,
+      "text": "I love my family. They're the only people who can make me scream and then ask what I want for dinner.",
+      "norm": "i love my family they re the only people who can make me scream and then ask what i want for dinner",
+      "topics": [
+        "family"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 101
+    },
+    {
+      "id": 62,
+      "text": "My family group chat has 47 unread messages, and I'm afraid to open them in case they're all about what's for dinner.",
+      "norm": "my family group chat has 47 unread messages and i m afraid to open them in case they re all about what s for dinner",
+      "topics": [
+        "family",
+        "group-chats"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 117
+    },
+    {
+      "id": 63,
+      "text": "I'd rather get a root canal than do small talk. At least a root canal has a clear ending.",
+      "norm": "i d rather get a root canal than do small talk at least a root canal has a clear ending",
+      "topics": [
+        "small-talk",
+        "dentists"
+      ],
+      "vibes": [
+        "relatable",
+        "dark",
+        "clever",
+        "clean"
+      ],
+      "chars": 89
+    },
+    {
+      "id": 64,
+      "text": "My answer to 'What's new?' is always 'Not much,' even if I've been to the moon. It's safer.",
+      "norm": "my answer to what s new is always not much even if i ve been to the moon it s safer",
+      "topics": [
+        "small-talk"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 91
+    },
+    {
+      "id": 65,
+      "text": "I don't need coffee to wake up. I need coffee to be a person who deserves to be awake.",
+      "norm": "i don t need coffee to wake up i need coffee to be a person who deserves to be awake",
+      "topics": [
+        "coffee",
+        "mornings"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 86
+    },
+    {
+      "id": 66,
+      "text": "My coffee order is 'whatever will help me forgive my alarm clock.'",
+      "norm": "my coffee order is whatever will help me forgive my alarm clock",
+      "topics": [
+        "coffee",
+        "mornings"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 66
+    },
+    {
+      "id": 67,
+      "text": "I drink tea when I want to feel calm, and then I check my pulse to see why my heart is racing.",
+      "norm": "i drink tea when i want to feel calm and then i check my pulse to see why my heart is racing",
+      "topics": [
+        "tea"
+      ],
+      "vibes": [
+        "relatable",
+        "clean"
+      ],
+      "chars": 94
+    },
+    {
+      "id": 68,
+      "text": "My tea bag's tag says 'relax.' It's the only thing in the house that listens to me.",
+      "norm": "my tea bag s tag says relax it s the only thing in the house that listens to me",
+      "topics": [
+        "tea",
+        "family"
+      ],
+      "vibes": [
+        "relatable",
+        "weird",
+        "clean"
+      ],
+      "chars": 83
+    },
+    {
+      "id": 69,
+      "text": "I ordered a whole pizza for myself, and they cut it into eight slices. That's eight servings, so it's basically a salad.",
+      "norm": "i ordered a whole pizza for myself and they cut it into eight slices that s eight servings so it s basically a salad",
+      "topics": [
+        "pizza",
+        "diets"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 120
+    },
+    {
+      "id": 70,
+      "text": "Pizza is a circle cut into triangles and served in a square box. The geometry is trying to teach me patience.",
+      "norm": "pizza is a circle cut into triangles and served in a square box the geometry is trying to teach me patience",
+      "topics": [
+        "pizza"
+      ],
+      "vibes": [
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 109
+    },
+    {
+      "id": 71,
+      "text": "A taco is just a salad that folded under pressure.",
+      "norm": "a taco is just a salad that folded under pressure",
+      "topics": [
+        "tacos",
+        "diets"
+      ],
+      "vibes": [
+        "clever",
+        "relatable",
+        "clean",
+        "short"
+      ],
+      "chars": 50
+    },
+    {
+      "id": 72,
+      "text": "I tried to make tacos at home, but the shells broke, so we called it a bowl and gave it a promotion.",
+      "norm": "i tried to make tacos at home but the shells broke so we called it a bowl and gave it a promotion",
+      "topics": [
+        "tacos",
+        "cooking"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 100
+    },
+    {
+      "id": 73,
+      "text": "The serving size on the chip bag says 'about six chips.' I'm sorry, six what? Six bagfuls?",
+      "norm": "the serving size on the chip bag says about six chips i m sorry six what six bagfuls",
+      "topics": [
+        "snacks"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 90
+    },
+    {
+      "id": 74,
+      "text": "I only buy snacks with a resealable bag. That's how I tell myself I have self-control.",
+      "norm": "i only buy snacks with a resealable bag that s how i tell myself i have self control",
+      "topics": [
+        "snacks"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 86
+    },
+    {
+      "id": 75,
+      "text": "Breakfast is the most important meal of the day, which is why I eat it at 2 p.m. with a side of regret.",
+      "norm": "breakfast is the most important meal of the day which is why i eat it at 2 p m with a side of regret",
+      "topics": [
+        "breakfast"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 103
+    },
+    {
+      "id": 76,
+      "text": "I set my alarm for 6 a.m. to make a healthy breakfast. Then I hit snooze and called a granola bar 'breakfast.'",
+      "norm": "i set my alarm for 6 a m to make a healthy breakfast then i hit snooze and called a granola bar breakfast",
+      "topics": [
+        "breakfast",
+        "mornings"
+      ],
+      "vibes": [
+        "relatable",
+        "clean"
+      ],
+      "chars": 110
+    },
+    {
+      "id": 77,
+      "text": "My cooking is so bad the smoke alarm gives me a standing ovation.",
+      "norm": "my cooking is so bad the smoke alarm gives me a standing ovation",
+      "topics": [
+        "cooking"
+      ],
+      "vibes": [
+        "absurd",
+        "relatable",
+        "clean",
+        "short"
+      ],
+      "chars": 65
+    },
+    {
+      "id": 78,
+      "text": "I follow recipes exactly, except for the ingredients, the measurements, and the order.",
+      "norm": "i follow recipes exactly except for the ingredients the measurements and the order",
+      "topics": [
+        "cooking"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 86
+    },
+    {
+      "id": 79,
+      "text": "I went to the grocery store hungry, which is why I'm now the proud owner of four kinds of cheese and no plan.",
+      "norm": "i went to the grocery store hungry which is why i m now the proud owner of four kinds of cheese and no plan",
+      "topics": [
+        "groceries",
+        "cooking",
+        "shopping"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 109
+    },
+    {
+      "id": 80,
+      "text": "I bought a reusable bag to save the planet. I've forgotten it every single time for four years.",
+      "norm": "i bought a reusable bag to save the planet i ve forgotten it every single time for four years",
+      "topics": [
+        "groceries",
+        "shopping"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 95
+    },
+    {
+      "id": 81,
+      "text": "I'm on a new diet where I only eat food cut into small pieces. It's called sharing with a toddler.",
+      "norm": "i m on a new diet where i only eat food cut into small pieces it s called sharing with a toddler",
+      "topics": [
+        "diets",
+        "parenting",
+        "kids"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 98
+    },
+    {
+      "id": 82,
+      "text": "I told my doctor I was on a strict diet. He asked what it was. I said, 'Strict.'",
+      "norm": "i told my doctor i was on a strict diet he asked what it was i said strict",
+      "topics": [
+        "diets",
+        "doctors"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 80
+    },
+    {
+      "id": 83,
+      "text": "I told myself I'd only have one cookie. Four cookies later, I realized I'd been talking to a very small cookie.",
+      "norm": "i told myself i d only have one cookie four cookies later i realized i d been talking to a very small cookie",
+      "topics": [
+        "desserts",
+        "snacks"
+      ],
+      "vibes": [
+        "relatable",
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 111
+    },
+    {
+      "id": 84,
+      "text": "The cake said 'serves eight.' It didn't say who. I'm only one person, but I'm ambitious.",
+      "norm": "the cake said serves eight it didn t say who i m only one person but i m ambitious",
+      "topics": [
+        "desserts"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 88
+    },
+    {
+      "id": 85,
+      "text": "My dog knows three commands: sit, stay, and 'why are you holding a slice of cheese?'",
+      "norm": "my dog knows three commands sit stay and why are you holding a slice of cheese",
+      "topics": [
+        "dogs",
+        "pets"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 84
+    },
+    {
+      "id": 86,
+      "text": "My dog barked at the mailman for twenty minutes, then watched him leave like he was sad to see him go.",
+      "norm": "my dog barked at the mailman for twenty minutes then watched him leave like he was sad to see him go",
+      "topics": [
+        "dogs",
+        "neighbors"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 102
+    },
+    {
+      "id": 87,
+      "text": "My dog is a rescue. Mostly he rescues me from ever having the last bite of anything.",
+      "norm": "my dog is a rescue mostly he rescues me from ever having the last bite of anything",
+      "topics": [
+        "dogs",
+        "pets"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clever",
+        "clean"
+      ],
+      "chars": 84
+    },
+    {
+      "id": 88,
+      "text": "My cat has a favorite person, and it's whoever is allergic to cats.",
+      "norm": "my cat has a favorite person and it s whoever is allergic to cats",
+      "topics": [
+        "cats",
+        "pets"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 67
+    },
+    {
+      "id": 89,
+      "text": "My cat sleeps sixteen hours a day and still expects me to be productive. She's basically my manager.",
+      "norm": "my cat sleeps sixteen hours a day and still expects me to be productive she s basically my manager",
+      "topics": [
+        "cats",
+        "pets",
+        "bosses"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 100
+    },
+    {
+      "id": 90,
+      "text": "I wanted a pet that wouldn't judge me. I got a fish. He judges me.",
+      "norm": "i wanted a pet that wouldn t judge me i got a fish he judges me",
+      "topics": [
+        "pets",
+        "animals"
+      ],
+      "vibes": [
+        "relatable",
+        "weird",
+        "clean",
+        "short"
+      ],
+      "chars": 66
+    },
+    {
+      "id": 91,
+      "text": "The vet asked what my dog's diet was. I said, 'Kibble, mostly, plus whatever falls on the floor.' The dog nodded.",
+      "norm": "the vet asked what my dog s diet was i said kibble mostly plus whatever falls on the floor the dog nodded",
+      "topics": [
+        "pets",
+        "dogs",
+        "diets"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 113
+    },
+    {
+      "id": 92,
+      "text": "Laundry day is just a reminder that I own way more clothes than I'm willing to fold.",
+      "norm": "laundry day is just a reminder that i own way more clothes than i m willing to fold",
+      "topics": [
+        "laundry",
+        "fashion"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 84
+    },
+    {
+      "id": 93,
+      "text": "I separated my laundry into lights, darks, and 'I'll wear it anyway.'",
+      "norm": "i separated my laundry into lights darks and i ll wear it anyway",
+      "topics": [
+        "laundry"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 69
+    },
+    {
+      "id": 94,
+      "text": "I bought a pack of identical socks so a missing one wouldn't matter. The dryer took that personally.",
+      "norm": "i bought a pack of identical socks so a missing one wouldn t matter the dryer took that personally",
+      "topics": [
+        "socks",
+        "laundry"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean"
+      ],
+      "chars": 100
+    },
+    {
+      "id": 95,
+      "text": "The dryer ate one sock and then looked at me like it wanted a thank-you note.",
+      "norm": "the dryer ate one sock and then looked at me like it wanted a thank you note",
+      "topics": [
+        "socks",
+        "laundry"
+      ],
+      "vibes": [
+        "weird",
+        "absurd",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 77
+    },
+    {
+      "id": 96,
+      "text": "I cleaned my room by moving the pile from the floor to the bed. That's not cleaning, that's a relocation.",
+      "norm": "i cleaned my room by moving the pile from the floor to the bed that s not cleaning that s a relocation",
+      "topics": [
+        "cleaning"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 105
+    },
+    {
+      "id": 97,
+      "text": "I don't have a cleaning schedule. I have a 'someone is coming over' schedule.",
+      "norm": "i don t have a cleaning schedule i have a someone is coming over schedule",
+      "topics": [
+        "cleaning"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 77
+    },
+    {
+      "id": 98,
+      "text": "I love sleep. It's the only thing that lets me escape my problems and the only thing I can't do when I have problems.",
+      "norm": "i love sleep it s the only thing that lets me escape my problems and the only thing i can t do when i have problems",
+      "topics": [
+        "sleep"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 117
+    },
+    {
+      "id": 99,
+      "text": "I told myself I'd go to bed early, and then my phone said, 'Let me just show you one more thing.'",
+      "norm": "i told myself i d go to bed early and then my phone said let me just show you one more thing",
+      "topics": [
+        "sleep",
+        "phones"
+      ],
+      "vibes": [
+        "relatable",
+        "clean"
+      ],
+      "chars": 97
+    },
+    {
+      "id": 100,
+      "text": "I don't hate mornings. I hate the part where I have to be awake.",
+      "norm": "i don t hate mornings i hate the part where i have to be awake",
+      "topics": [
+        "mornings"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 64
+    },
+    {
+      "id": 101,
+      "text": "My alarm clock and I have an agreement: it rings, I ignore it, and we both pretend we tried.",
+      "norm": "my alarm clock and i have an agreement it rings i ignore it and we both pretend we tried",
+      "topics": [
+        "mornings",
+        "sleep"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 92
+    },
+    {
+      "id": 102,
+      "text": "A nap is just a crime scene where the victim is your to-do list.",
+      "norm": "a nap is just a crime scene where the victim is your to do list",
+      "topics": [
+        "naps"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 64
+    },
+    {
+      "id": 103,
+      "text": "I took a twenty-minute nap and woke up three hours later, so I'm basically a time traveler who lost his luggage.",
+      "norm": "i took a twenty minute nap and woke up three hours later so i m basically a time traveler who lost his luggage",
+      "topics": [
+        "naps",
+        "time-travel"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 112
+    },
+    {
+      "id": 104,
+      "text": "I bought a sofa that converts into a bed. It converted my living room into a place where nobody wants to sit on the sofa.",
+      "norm": "i bought a sofa that converts into a bed it converted my living room into a place where nobody wants to sit on the sofa",
+      "topics": [
+        "furniture"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 121
+    },
+    {
+      "id": 105,
+      "text": "The instruction manual said 'assembly is easy.' That's why I have a table that wobbles whenever I have an opinion.",
+      "norm": "the instruction manual said assembly is easy that s why i have a table that wobbles whenever i have an opinion",
+      "topics": [
+        "furniture"
+      ],
+      "vibes": [
+        "relatable",
+        "absurd",
+        "clever",
+        "clean"
+      ],
+      "chars": 114
+    },
+    {
+      "id": 106,
+      "text": "My phone dies at 20 percent, which is also how much patience I have left when someone says 'quick question.'",
+      "norm": "my phone dies at 20 percent which is also how much patience i have left when someone says quick question",
+      "topics": [
+        "phones",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 108
+    },
+    {
+      "id": 107,
+      "text": "I put my phone on Do Not Disturb, and my mom treated it like a personal challenge.",
+      "norm": "i put my phone on do not disturb and my mom treated it like a personal challenge",
+      "topics": [
+        "phones",
+        "family"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 82
+    },
+    {
+      "id": 108,
+      "text": "Our Wi-Fi password is so strong that even we can't remember it. It's our family's most secure secret.",
+      "norm": "our wi fi password is so strong that even we can t remember it it s our family s most secure secret",
+      "topics": [
+        "wifi",
+        "family"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 101
+    },
+    {
+      "id": 109,
+      "text": "I turned off the Wi-Fi for one hour to see what would happen. My kids looked at me like I'd cancelled Christmas.",
+      "norm": "i turned off the wi fi for one hour to see what would happen my kids looked at me like i d cancelled christmas",
+      "topics": [
+        "wifi",
+        "parenting",
+        "kids"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 112
+    },
+    {
+      "id": 110,
+      "text": "I spent two hours choosing a profile picture that says 'I don't care about profile pictures.'",
+      "norm": "i spent two hours choosing a profile picture that says i don t care about profile pictures",
+      "topics": [
+        "social-media"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 93
+    },
+    {
+      "id": 111,
+      "text": "I don't post much. I just scroll through other people's lives and feel moderately bad about my living room.",
+      "norm": "i don t post much i just scroll through other people s lives and feel moderately bad about my living room",
+      "topics": [
+        "social-media"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 107
+    },
+    {
+      "id": 112,
+      "text": "I asked an AI to write something funny. It gave me a list of reasons it wouldn't.",
+      "norm": "i asked an ai to write something funny it gave me a list of reasons it wouldn t",
+      "topics": [
+        "ai"
+      ],
+      "vibes": [
+        "relatable",
+        "absurd",
+        "clever",
+        "clean"
+      ],
+      "chars": 81
+    },
+    {
+      "id": 113,
+      "text": "I told an AI to be funny. It replied with a pun and then apologized for the pun. I think it's human.",
+      "norm": "i told an ai to be funny it replied with a pun and then apologized for the pun i think it s human",
+      "topics": [
+        "ai"
+      ],
+      "vibes": [
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 100
+    },
+    {
+      "id": 114,
+      "text": "I bought a robot vacuum. It's been stuck under the couch for a week, and I think it's happier there.",
+      "norm": "i bought a robot vacuum it s been stuck under the couch for a week and i think it s happier there",
+      "topics": [
+        "robots",
+        "cleaning"
+      ],
+      "vibes": [
+        "relatable",
+        "weird",
+        "clean"
+      ],
+      "chars": 100
+    },
+    {
+      "id": 115,
+      "text": "I asked my robot vacuum to clean the kitchen. It went straight to the couch and took a nap. It's basically a teenager.",
+      "norm": "i asked my robot vacuum to clean the kitchen it went straight to the couch and took a nap it s basically a teenager",
+      "topics": [
+        "robots",
+        "parenting",
+        "cleaning",
+        "naps"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 118
+    },
+    {
+      "id": 116,
+      "text": "I only play games on 'easy' because I have nothing to prove and a lot of pride.",
+      "norm": "i only play games on easy because i have nothing to prove and a lot of pride",
+      "topics": [
+        "gaming"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 79
+    },
+    {
+      "id": 117,
+      "text": "I told my mom I'd pause my online game. She said, 'You can't pause an online game.' I said, 'Not with that attitude.'",
+      "norm": "i told my mom i d pause my online game she said you can t pause an online game i said not with that attitude",
+      "topics": [
+        "gaming",
+        "kids",
+        "parenting"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 117
+    },
+    {
+      "id": 118,
+      "text": "I spent more time choosing something to watch than watching it. The best part was avoiding a bad movie.",
+      "norm": "i spent more time choosing something to watch than watching it the best part was avoiding a bad movie",
+      "topics": [
+        "streaming",
+        "movies"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 103
+    },
+    {
+      "id": 119,
+      "text": "I read the whole plot of a show before watching it so I can spend the episodes feeling superior.",
+      "norm": "i read the whole plot of a show before watching it so i can spend the episodes feeling superior",
+      "topics": [
+        "streaming",
+        "books"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 96
+    },
+    {
+      "id": 120,
+      "text": "I changed my password to something impossible to guess: 'I remember it.'",
+      "norm": "i changed my password to something impossible to guess i remember it",
+      "topics": [
+        "passwords"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 72
+    },
+    {
+      "id": 121,
+      "text": "My password is 'forgot my password.' When I forget it, the website says, 'Your password is incorrect.' I think it's mocking me.",
+      "norm": "my password is forgot my password when i forget it the website says your password is incorrect i think it s mocking me",
+      "topics": [
+        "passwords"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 127
+    },
+    {
+      "id": 122,
+      "text": "My family group chat has three rules: no politics, no baby photos, and no talking about the rules.",
+      "norm": "my family group chat has three rules no politics no baby photos and no talking about the rules",
+      "topics": [
+        "group-chats",
+        "family"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 98
+    },
+    {
+      "id": 123,
+      "text": "I was accidentally removed from a group chat. I asked to be added back, and now I'm in a group chat called 'Why did we remove you?'",
+      "norm": "i was accidentally removed from a group chat i asked to be added back and now i m in a group chat called why did we remove you",
+      "topics": [
+        "group-chats"
+      ],
+      "vibes": [
+        "weird",
+        "absurd",
+        "clean"
+      ],
+      "chars": 131
+    },
+    {
+      "id": 124,
+      "text": "I bought a T-shirt online that said 'true to size.' It fit my houseplant perfectly.",
+      "norm": "i bought a t shirt online that said true to size it fit my houseplant perfectly",
+      "topics": [
+        "online-shopping",
+        "fashion"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean"
+      ],
+      "chars": 83
+    },
+    {
+      "id": 125,
+      "text": "I added $80 of stuff to my cart to get free shipping, then paid $12 for shipping to avoid the $80.",
+      "norm": "i added 80 of stuff to my cart to get free shipping then paid 12 for shipping to avoid the 80",
+      "topics": [
+        "online-shopping",
+        "shopping",
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 98
+    },
+    {
+      "id": 126,
+      "text": "I told the airline I was flexible, so they moved my flight from Tuesday to 'eventually.'",
+      "norm": "i told the airline i was flexible so they moved my flight from tuesday to eventually",
+      "topics": [
+        "travel",
+        "flying"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 88
+    },
+    {
+      "id": 127,
+      "text": "I travel light: one bag, one book, and a strong sense of regret.",
+      "norm": "i travel light one bag one book and a strong sense of regret",
+      "topics": [
+        "travel"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 64
+    },
+    {
+      "id": 128,
+      "text": "I honked at the car in front of me, and the driver got out. I said, 'I was just saying hi!' He said, 'You were saying hi for three minutes.'",
+      "norm": "i honked at the car in front of me and the driver got out i said i was just saying hi he said you were saying hi for three minutes",
+      "topics": [
+        "traffic",
+        "driving"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 140
+    },
+    {
+      "id": 129,
+      "text": "I got stuck in traffic behind a sign that said 'We're not blocking traffic, we're traffic.'",
+      "norm": "i got stuck in traffic behind a sign that said we re not blocking traffic we re traffic",
+      "topics": [
+        "traffic",
+        "driving"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 91
+    },
+    {
+      "id": 130,
+      "text": "I'm a great driver when no one else is on the road. The problem is the people.",
+      "norm": "i m a great driver when no one else is on the road the problem is the people",
+      "topics": [
+        "driving"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 78
+    },
+    {
+      "id": 131,
+      "text": "My GPS told me to turn right, so I did. Now I'm in a lake. It says, 'Recalculating.'",
+      "norm": "my gps told me to turn right so i did now i m in a lake it says recalculating",
+      "topics": [
+        "driving",
+        "robots"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 84
+    },
+    {
+      "id": 132,
+      "text": "I parallel parked perfectly once, but nobody saw it, so it doesn't count.",
+      "norm": "i parallel parked perfectly once but nobody saw it so it doesn t count",
+      "topics": [
+        "driving",
+        "traffic"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 73
+    },
+    {
+      "id": 133,
+      "text": "I asked for a window seat, an aisle seat, and a seat next to nobody. I got the middle seat next to a man who sneezed in my direction.",
+      "norm": "i asked for a window seat an aisle seat and a seat next to nobody i got the middle seat next to a man who sneezed in my direction",
+      "topics": [
+        "flying",
+        "travel"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 133
+    },
+    {
+      "id": 134,
+      "text": "I always arrive at the airport three hours early so I can spend them looking for the bathroom.",
+      "norm": "i always arrive at the airport three hours early so i can spend them looking for the bathroom",
+      "topics": [
+        "flying",
+        "travel",
+        "waiting-rooms"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 94
+    },
+    {
+      "id": 135,
+      "text": "The hotel room was so small the 'Do Not Disturb' sign was just a sticky note that said 'Please.'",
+      "norm": "the hotel room was so small the do not disturb sign was just a sticky note that said please",
+      "topics": [
+        "hotels",
+        "travel"
+      ],
+      "vibes": [
+        "absurd",
+        "short",
+        "weird",
+        "clean"
+      ],
+      "chars": 96
+    },
+    {
+      "id": 136,
+      "text": "I asked the hotel clerk if the room had a view. He said, 'Yes, of the hallway.' I said, 'I'll take it. I love drama.'",
+      "norm": "i asked the hotel clerk if the room had a view he said yes of the hallway i said i ll take it i love drama",
+      "topics": [
+        "hotels",
+        "travel"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean"
+      ],
+      "chars": 117
+    },
+    {
+      "id": 137,
+      "text": "I asked the waiter for a table by the window. He said, 'Sorry, all our tables are by the floor.'",
+      "norm": "i asked the waiter for a table by the window he said sorry all our tables are by the floor",
+      "topics": [
+        "restaurants"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean"
+      ],
+      "chars": 96
+    },
+    {
+      "id": 138,
+      "text": "The menu said 'homemade,' which made me wonder who lives in the kitchen.",
+      "norm": "the menu said homemade which made me wonder who lives in the kitchen",
+      "topics": [
+        "restaurants",
+        "cooking"
+      ],
+      "vibes": [
+        "weird",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 72
+    },
+    {
+      "id": 139,
+      "text": "I asked the waiter how spicy the curry was. He said, 'It's not bad.' He was sweating.",
+      "norm": "i asked the waiter how spicy the curry was he said it s not bad he was sweating",
+      "topics": [
+        "restaurants"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 85
+    },
+    {
+      "id": 140,
+      "text": "I've been in this waiting room so long I've started thinking of the magazines as old friends and the chair as family.",
+      "norm": "i ve been in this waiting room so long i ve started thinking of the magazines as old friends and the chair as family",
+      "topics": [
+        "waiting-rooms",
+        "doctors"
+      ],
+      "vibes": [
+        "relatable",
+        "absurd",
+        "clean"
+      ],
+      "chars": 117
+    },
+    {
+      "id": 141,
+      "text": "The doctor's office had a sign that said 'Please check in at the desk.' I checked in, and the desk said, 'Have a seat.' We're basically dating.",
+      "norm": "the doctor s office had a sign that said please check in at the desk i checked in and the desk said have a seat we re basically dating",
+      "topics": [
+        "waiting-rooms",
+        "doctors",
+        "dating"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 143
+    },
+    {
+      "id": 142,
+      "text": "I met my neighbor in the elevator, and we both pretended to check our phones. He didn't have a phone. I think he was checking his hand.",
+      "norm": "i met my neighbor in the elevator and we both pretended to check our phones he didn t have a phone i think he was checking his hand",
+      "topics": [
+        "elevators",
+        "neighbors"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 135
+    },
+    {
+      "id": 143,
+      "text": "The elevator small talk was going great until someone asked, 'So, what do you do?' and the doors opened too soon.",
+      "norm": "the elevator small talk was going great until someone asked so what do you do and the doors opened too soon",
+      "topics": [
+        "elevators",
+        "small-talk",
+        "work"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 113
+    },
+    {
+      "id": 144,
+      "text": "The weather report said 20 percent chance of rain, so I brought an umbrella. It rained the other 80 percent just to prove a point.",
+      "norm": "the weather report said 20 percent chance of rain so i brought an umbrella it rained the other 80 percent just to prove a point",
+      "topics": [
+        "weather"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 130
+    },
+    {
+      "id": 145,
+      "text": "I checked the weather before leaving the house. The app said 'cloudy,' so I brought a coat and a sense of betrayal.",
+      "norm": "i checked the weather before leaving the house the app said cloudy so i brought a coat and a sense of betrayal",
+      "topics": [
+        "weather"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 115
+    },
+    {
+      "id": 146,
+      "text": "The bus was so late that the driver apologized. I said, 'That's okay, I had time to rethink all my choices.'",
+      "norm": "the bus was so late that the driver apologized i said that s okay i had time to rethink all my choices",
+      "topics": [
+        "public-transit"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 108
+    },
+    {
+      "id": 147,
+      "text": "I gave up my seat on the subway to a woman carrying a toddler. The toddler gave me a look that said, 'You'll regret this.'",
+      "norm": "i gave up my seat on the subway to a woman carrying a toddler the toddler gave me a look that said you ll regret this",
+      "topics": [
+        "public-transit",
+        "parenting",
+        "kids"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 122
+    },
+    {
+      "id": 148,
+      "text": "I'm at the age where I bend down to pick something up and make a plan for how to get back up.",
+      "norm": "i m at the age where i bend down to pick something up and make a plan for how to get back up",
+      "topics": [
+        "aging"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 93
+    },
+    {
+      "id": 149,
+      "text": "I'm at the age where I make a noise getting up and another noise sitting down. My body has a soundtrack.",
+      "norm": "i m at the age where i make a noise getting up and another noise sitting down my body has a soundtrack",
+      "topics": [
+        "aging"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 104
+    },
+    {
+      "id": 150,
+      "text": "I did ten push-ups today. Well, I thought about doing ten push-ups, which is basically the same thing if you count mental effort.",
+      "norm": "i did ten push ups today well i thought about doing ten push ups which is basically the same thing if you count mental effort",
+      "topics": [
+        "fitness",
+        "gym"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 129
+    },
+    {
+      "id": 151,
+      "text": "My fitness tracker says I walked 10,000 steps today. Most of them were looking for my other shoe.",
+      "norm": "my fitness tracker says i walked 10 000 steps today most of them were looking for my other shoe",
+      "topics": [
+        "fitness",
+        "memory"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 97
+    },
+    {
+      "id": 152,
+      "text": "I went to the gym and paid for a year in advance. I've been once, so technically I'm a very generous donor.",
+      "norm": "i went to the gym and paid for a year in advance i ve been once so technically i m a very generous donor",
+      "topics": [
+        "gym",
+        "fitness",
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 107
+    },
+    {
+      "id": 153,
+      "text": "My gym's slogan is 'No excuses.' I took one look at the stairs and said, 'Actually, I have several.'",
+      "norm": "my gym s slogan is no excuses i took one look at the stairs and said actually i have several",
+      "topics": [
+        "gym",
+        "fitness"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 100
+    },
+    {
+      "id": 154,
+      "text": "The doctor asked if I exercise. I said, 'I walk to the fridge.' He said, 'That's not exercise.' I said, 'Then why am I out of breath?'",
+      "norm": "the doctor asked if i exercise i said i walk to the fridge he said that s not exercise i said then why am i out of breath",
+      "topics": [
+        "doctors",
+        "fitness"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 134
+    },
+    {
+      "id": 155,
+      "text": "My doctor told me to take it easy. I said, 'I've been taking it easy for years. Where's my medal?'",
+      "norm": "my doctor told me to take it easy i said i ve been taking it easy for years where s my medal",
+      "topics": [
+        "doctors"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 98
+    },
+    {
+      "id": 156,
+      "text": "My dentist asked if I flossed. I said, 'Yes.' He asked how often. I said, 'Every time I have an appointment.'",
+      "norm": "my dentist asked if i flossed i said yes he asked how often i said every time i have an appointment",
+      "topics": [
+        "dentists",
+        "doctors"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 109
+    },
+    {
+      "id": 157,
+      "text": "My dentist said I need to stop grinding my teeth. I said, 'Tell my boss.'",
+      "norm": "my dentist said i need to stop grinding my teeth i said tell my boss",
+      "topics": [
+        "dentists",
+        "work",
+        "bosses"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 73
+    },
+    {
+      "id": 158,
+      "text": "My therapist said I should stop pretending everything is fine. That sounded like a lot of work.",
+      "norm": "my therapist said i should stop pretending everything is fine that sounded like a lot of work",
+      "topics": [
+        "therapy"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 95
+    },
+    {
+      "id": 159,
+      "text": "I told my therapist I was afraid of being early. She said, 'So you're always late?' I said, 'Don't rush me.'",
+      "norm": "i told my therapist i was afraid of being early she said so you re always late i said don t rush me",
+      "topics": [
+        "therapy",
+        "waiting-rooms"
+      ],
+      "vibes": [
+        "clever",
+        "absurd",
+        "clean"
+      ],
+      "chars": 108
+    },
+    {
+      "id": 160,
+      "text": "I have a memory like a steel trap. Unfortunately, I forgot where I buried it.",
+      "norm": "i have a memory like a steel trap unfortunately i forgot where i buried it",
+      "topics": [
+        "memory"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 77
+    },
+    {
+      "id": 161,
+      "text": "I finally remembered what I came into the kitchen for. Then I realized I was in the living room.",
+      "norm": "i finally remembered what i came into the kitchen for then i realized i was in the living room",
+      "topics": [
+        "memory"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 96
+    },
+    {
+      "id": 162,
+      "text": "I told everyone I didn't want a big deal for my birthday. They threw me a small surprise party with a medium deal.",
+      "norm": "i told everyone i didn t want a big deal for my birthday they threw me a small surprise party with a medium deal",
+      "topics": [
+        "birthdays"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 114
+    },
+    {
+      "id": 163,
+      "text": "I told everyone not to make a big deal of my birthday, then spent the whole day checking my phone to see who did.",
+      "norm": "i told everyone not to make a big deal of my birthday then spent the whole day checking my phone to see who did",
+      "topics": [
+        "birthdays",
+        "phones"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 113
+    },
+    {
+      "id": 164,
+      "text": "I told my barber I wanted 'something different.' He gave me a haircut that made me look like I'd lost a bet.",
+      "norm": "i told my barber i wanted something different he gave me a haircut that made me look like i d lost a bet",
+      "topics": [
+        "haircuts"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 108
+    },
+    {
+      "id": 165,
+      "text": "The barber asked how I wanted my hair cut. I said, 'Good.' He said, 'I'm not a magician.'",
+      "norm": "the barber asked how i wanted my hair cut i said good he said i m not a magician",
+      "topics": [
+        "haircuts",
+        "magic"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 89
+    },
+    {
+      "id": 166,
+      "text": "My closet is full of clothes I'm going to fit into again someday. It's basically a museum of optimistic fabric.",
+      "norm": "my closet is full of clothes i m going to fit into again someday it s basically a museum of optimistic fabric",
+      "topics": [
+        "fashion"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 111
+    },
+    {
+      "id": 167,
+      "text": "My fashion philosophy is simple: if I wore it yesterday, it's vintage today.",
+      "norm": "my fashion philosophy is simple if i wore it yesterday it s vintage today",
+      "topics": [
+        "fashion"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 76
+    },
+    {
+      "id": 168,
+      "text": "The movie trailer showed the whole plot, so I saved $15 and replayed it in my head.",
+      "norm": "the movie trailer showed the whole plot so i saved 15 and replayed it in my head",
+      "topics": [
+        "movies",
+        "money"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 83
+    },
+    {
+      "id": 169,
+      "text": "I always cry at the same part of every movie: the credits, when I realize I paid to be that confused.",
+      "norm": "i always cry at the same part of every movie the credits when i realize i paid to be that confused",
+      "topics": [
+        "movies"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 101
+    },
+    {
+      "id": 170,
+      "text": "I sing in the shower because the acoustics make me sound amazing. The neighbors think I'm either gifted or dying.",
+      "norm": "i sing in the shower because the acoustics make me sound amazing the neighbors think i m either gifted or dying",
+      "topics": [
+        "music",
+        "neighbors"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 113
+    },
+    {
+      "id": 171,
+      "text": "The song said 'You can't touch this,' so I touched it. Now I'm banned from the radio station.",
+      "norm": "the song said you can t touch this so i touched it now i m banned from the radio station",
+      "topics": [
+        "music"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 93
+    },
+    {
+      "id": 172,
+      "text": "I read a book about procrastination. It took me six months to finish the first chapter.",
+      "norm": "i read a book about procrastination it took me six months to finish the first chapter",
+      "topics": [
+        "books"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 87
+    },
+    {
+      "id": 173,
+      "text": "I have a bookshelf full of books I'm going to read someday. It's more of a museum of good intentions.",
+      "norm": "i have a bookshelf full of books i m going to read someday it s more of a museum of good intentions",
+      "topics": [
+        "books"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 101
+    },
+    {
+      "id": 174,
+      "text": "I went to the museum and saw a blank canvas. I said, 'I could do that.' The guard said, 'You're not allowed to.'",
+      "norm": "i went to the museum and saw a blank canvas i said i could do that the guard said you re not allowed to",
+      "topics": [
+        "art"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 112
+    },
+    {
+      "id": 175,
+      "text": "My kid drew a picture of the family, and everyone had six fingers. I said, 'Why six?' He said, 'That's how many I could fit.'",
+      "norm": "my kid drew a picture of the family and everyone had six fingers i said why six he said that s how many i could fit",
+      "topics": [
+        "art",
+        "kids",
+        "parenting"
+      ],
+      "vibes": [
+        "wholesome",
+        "weird",
+        "clean"
+      ],
+      "chars": 125
+    },
+    {
+      "id": 176,
+      "text": "I'm not athletic, but I'm great at watching other people be athletic while eating nachos.",
+      "norm": "i m not athletic but i m great at watching other people be athletic while eating nachos",
+      "topics": [
+        "sports",
+        "snacks"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 89
+    },
+    {
+      "id": 177,
+      "text": "I tried watching a soccer match; the score was 1–0 and the game lasted ninety minutes. That's a lot of work for one number.",
+      "norm": "i tried watching a soccer match the score was 1 0 and the game lasted ninety minutes that s a lot of work for one number",
+      "topics": [
+        "sports"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 123
+    },
+    {
+      "id": 178,
+      "text": "The holiday card said 'We're so blessed.' It was signed by the family dog.",
+      "norm": "the holiday card said we re so blessed it was signed by the family dog",
+      "topics": [
+        "holidays",
+        "dogs"
+      ],
+      "vibes": [
+        "wholesome",
+        "weird",
+        "clean",
+        "short"
+      ],
+      "chars": 74
+    },
+    {
+      "id": 179,
+      "text": "I put up the holiday lights in November. It's February, and they're still up. I call it 'festive laziness.'",
+      "norm": "i put up the holiday lights in november it s february and they re still up i call it festive laziness",
+      "topics": [
+        "holidays",
+        "cleaning"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 107
+    },
+    {
+      "id": 180,
+      "text": "Summer is the only time of year when I'm too hot to be productive and too cold in every store I walk into.",
+      "norm": "summer is the only time of year when i m too hot to be productive and too cold in every store i walk into",
+      "topics": [
+        "summer"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 106
+    },
+    {
+      "id": 181,
+      "text": "I told my kids to play outside. They said, 'It's too hot.' I said, 'When I was a kid, we didn't have air conditioning.' They said, 'We know. You tell us every summer.'",
+      "norm": "i told my kids to play outside they said it s too hot i said when i was a kid we didn t have air conditioning they said we know you tell us every summer",
+      "topics": [
+        "summer",
+        "parenting",
+        "kids"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 167
+    },
+    {
+      "id": 182,
+      "text": "I always plan to do big things on the weekend. Then Saturday comes, and my couch gives me a look.",
+      "norm": "i always plan to do big things on the weekend then saturday comes and my couch gives me a look",
+      "topics": [
+        "weekends",
+        "furniture"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 97
+    },
+    {
+      "id": 183,
+      "text": "On Saturday I planned to do nothing. I only got halfway through, so I had to finish the rest on Sunday.",
+      "norm": "on saturday i planned to do nothing i only got halfway through so i had to finish the rest on sunday",
+      "topics": [
+        "weekends",
+        "naps"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 103
+    },
+    {
+      "id": 184,
+      "text": "We played Monopoly and my brother flipped the board. I said, 'That's not how you become a landlord.'",
+      "norm": "we played monopoly and my brother flipped the board i said that s not how you become a landlord",
+      "topics": [
+        "board-games",
+        "siblings"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 100
+    },
+    {
+      "id": 185,
+      "text": "My family plays board games for fun. The winner gets bragging rights, and the loser gets a lifetime of 'remember when you lost?'",
+      "norm": "my family plays board games for fun the winner gets bragging rights and the loser gets a lifetime of remember when you lost",
+      "topics": [
+        "board-games",
+        "family"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 128
+    },
+    {
+      "id": 186,
+      "text": "I started a podcast where I read my out-of-office replies in a serious voice. It's called 'Sorry for the Delay.'",
+      "norm": "i started a podcast where i read my out of office replies in a serious voice it s called sorry for the delay",
+      "topics": [
+        "podcasts",
+        "work",
+        "emails"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 112
+    },
+    {
+      "id": 187,
+      "text": "I listen to podcasts at 1.5x speed so I can finish them faster and forget them sooner.",
+      "norm": "i listen to podcasts at 1 5x speed so i can finish them faster and forget them sooner",
+      "topics": [
+        "podcasts"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean"
+      ],
+      "chars": 86
+    },
+    {
+      "id": 188,
+      "text": "I saw a squirrel on my bird feeder. I said, 'That's for birds.' He said, 'I'm a bird with a gym membership.'",
+      "norm": "i saw a squirrel on my bird feeder i said that s for birds he said i m a bird with a gym membership",
+      "topics": [
+        "animals",
+        "snacks"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 108
+    },
+    {
+      "id": 189,
+      "text": "A duck crossed the road. I said, 'Why?' It said, 'I don't have to explain myself to you.'",
+      "norm": "a duck crossed the road i said why it said i don t have to explain myself to you",
+      "topics": [
+        "animals",
+        "driving"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 89
+    },
+    {
+      "id": 190,
+      "text": "The T-Rex couldn't clap, which is why he never came to my birthday party. I don't hold it against him; it's just sad.",
+      "norm": "the t rex couldn t clap which is why he never came to my birthday party i don t hold it against him it s just sad",
+      "topics": [
+        "dinosaurs",
+        "birthdays"
+      ],
+      "vibes": [
+        "absurd",
+        "wholesome",
+        "clean"
+      ],
+      "chars": 117
+    },
+    {
+      "id": 191,
+      "text": "I asked a dinosaur why he was always angry. He said, 'Because everyone keeps calling me names and I forget them.'",
+      "norm": "i asked a dinosaur why he was always angry he said because everyone keeps calling me names and i forget them",
+      "topics": [
+        "dinosaurs",
+        "memory"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 113
+    },
+    {
+      "id": 192,
+      "text": "Aliens have been visiting Earth for thousands of years and never once stopped for a photo. Honestly, very rude.",
+      "norm": "aliens have been visiting earth for thousands of years and never once stopped for a photo honestly very rude",
+      "topics": [
+        "aliens"
+      ],
+      "vibes": [
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 111
+    },
+    {
+      "id": 193,
+      "text": "I asked an alien why he came to Earth. He said he was looking for intelligent life, then he looked at me and said, 'Keep looking.'",
+      "norm": "i asked an alien why he came to earth he said he was looking for intelligent life then he looked at me and said keep looking",
+      "topics": [
+        "aliens"
+      ],
+      "vibes": [
+        "clever",
+        "clean"
+      ],
+      "chars": 130
+    },
+    {
+      "id": 194,
+      "text": "My house is haunted, but the ghost is lazy. All he does is open the cabinets and leave them.",
+      "norm": "my house is haunted but the ghost is lazy all he does is open the cabinets and leave them",
+      "topics": [
+        "ghosts",
+        "furniture",
+        "cleaning"
+      ],
+      "vibes": [
+        "weird",
+        "relatable",
+        "clean"
+      ],
+      "chars": 92
+    },
+    {
+      "id": 195,
+      "text": "I told the ghost he could stay one more night if he paid rent. Now he haunts the landlord.",
+      "norm": "i told the ghost he could stay one more night if he paid rent now he haunts the landlord",
+      "topics": [
+        "ghosts",
+        "money"
+      ],
+      "vibes": [
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 90
+    },
+    {
+      "id": 196,
+      "text": "My superpower is making a whole pizza disappear. I don't have a cool name yet.",
+      "norm": "my superpower is making a whole pizza disappear i don t have a cool name yet",
+      "topics": [
+        "superheroes",
+        "pizza"
+      ],
+      "vibes": [
+        "relatable",
+        "wholesome",
+        "clean",
+        "short"
+      ],
+      "chars": 78
+    },
+    {
+      "id": 197,
+      "text": "I asked Superman to help me move. He said he was busy that day. I said, 'You can fly.' He said, 'Yes, but I can't lift boxes.'",
+      "norm": "i asked superman to help me move he said he was busy that day i said you can fly he said yes but i can t lift boxes",
+      "topics": [
+        "superheroes"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 126
+    },
+    {
+      "id": 198,
+      "text": "The villain tied me to the train tracks and then asked if I was okay. I think he's lonely.",
+      "norm": "the villain tied me to the train tracks and then asked if i was okay i think he s lonely",
+      "topics": [
+        "villains"
+      ],
+      "vibes": [
+        "weird",
+        "absurd",
+        "clean"
+      ],
+      "chars": 90
+    },
+    {
+      "id": 199,
+      "text": "My villain origin story started when someone ate my labeled yogurt.",
+      "norm": "my villain origin story started when someone ate my labeled yogurt",
+      "topics": [
+        "villains",
+        "office-life"
+      ],
+      "vibes": [
+        "relatable",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 67
+    },
+    {
+      "id": 200,
+      "text": "I built a time machine, but I didn't have time to test it.",
+      "norm": "i built a time machine but i didn t have time to test it",
+      "topics": [
+        "time-travel"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 58
+    },
+    {
+      "id": 201,
+      "text": "I went back in time to warn myself about the time machine. I was too busy building it to listen.",
+      "norm": "i went back in time to warn myself about the time machine i was too busy building it to listen",
+      "topics": [
+        "time-travel"
+      ],
+      "vibes": [
+        "clever",
+        "clean"
+      ],
+      "chars": 96
+    },
+    {
+      "id": 202,
+      "text": "The magician said, 'Pick a card.' I picked up the whole deck and handed it to him. He said, 'That's not how it works.' I said, 'Then why did you let me pick?'",
+      "norm": "the magician said pick a card i picked up the whole deck and handed it to him he said that s not how it works i said then why did you let me pick",
+      "topics": [
+        "magic"
+      ],
+      "vibes": [
+        "absurd",
+        "clever",
+        "clean"
+      ],
+      "chars": 158
+    },
+    {
+      "id": 203,
+      "text": "I bought a disappearing ink pen. I can't remember where I put it, but I'm sure it's around here somewhere.",
+      "norm": "i bought a disappearing ink pen i can t remember where i put it but i m sure it s around here somewhere",
+      "topics": [
+        "magic",
+        "memory"
+      ],
+      "vibes": [
+        "clever",
+        "weird",
+        "clean"
+      ],
+      "chars": 106
+    },
+    {
+      "id": 204,
+      "text": "The zombie apocalypse would be fine if the zombies just wanted to borrow a cup of sugar. But they want brains. I don't have those.",
+      "norm": "the zombie apocalypse would be fine if the zombies just wanted to borrow a cup of sugar but they want brains i don t have those",
+      "topics": [
+        "zombies"
+      ],
+      "vibes": [
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 130
+    },
+    {
+      "id": 205,
+      "text": "I told the zombie he could have my brain. He said, 'I'm on a diet.'",
+      "norm": "i told the zombie he could have my brain he said i m on a diet",
+      "topics": [
+        "zombies",
+        "diets"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean",
+        "short"
+      ],
+      "chars": 67
+    },
+    {
+      "id": 206,
+      "text": "I asked the dragon to stop burning my toast. He said, 'I'm not burning it, I'm adding flavor.' The toast was charcoal.",
+      "norm": "i asked the dragon to stop burning my toast he said i m not burning it i m adding flavor the toast was charcoal",
+      "topics": [
+        "dragons",
+        "breakfast"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clean"
+      ],
+      "chars": 118
+    },
+    {
+      "id": 207,
+      "text": "The dragon said he was a vegetarian. I said, 'You breathe fire.' He said, 'I don't swallow.'",
+      "norm": "the dragon said he was a vegetarian i said you breathe fire he said i don t swallow",
+      "topics": [
+        "dragons",
+        "diets"
+      ],
+      "vibes": [
+        "absurd",
+        "weird",
+        "clever",
+        "clean"
+      ],
+      "chars": 92
+    }
+  ]
+}

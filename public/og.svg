@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FFF7E8"/>
+  <circle cx="1040" cy="100" r="230" fill="#FFD23F"/>
+  <circle cx="90" cy="600" r="210" fill="#2ED3B7"/>
+  <path d="M0 548 Q300 478 600 548 T1200 535 L1200 630 L0 630 Z" fill="#FF4D2E"/>
+  <path d="M0 585 Q300 520 600 585 T1200 572 L1200 630 L0 630 Z" fill="#FF8A1F" opacity="0.85"/>
+
+  <g font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900">
+    <text x="64" y="110" font-size="27" fill="#2A1640" letter-spacing="4">THE INTERNET'S LAUGH VOLCANO</text>
+    <text x="56" y="272" font-size="132" fill="#2A1640" letter-spacing="2">LOLCANO</text>
+    <text x="64" y="368" font-size="62" fill="#FF4D2E">Laugh till you snort.</text>
+    <text x="66" y="436" font-size="29" fill="#2A1640">Fresh one-liners, judged blind, served hot.</text>
+    <text x="66" y="478" font-size="29" fill="#2A1640">1,101 vents. Endless snorts.</text>
+  </g>
+
+  <g transform="translate(905 250) scale(0.86)">
+    <ellipse cx="104" cy="222" rx="132" ry="20" fill="#FF4D2E"/>
+    <ellipse cx="104" cy="219" rx="96" ry="12" fill="#FF8A1F"/>
+    <path d="M12 218 C40 206 58 158 74 108 C82 82 90 72 102 70 L138 70 C150 72 158 82 166 108 C182 158 200 206 228 218 C188 230 52 230 12 218 Z" fill="#2A1640"/>
+    <path d="M76 96 C78 78 86 66 102 66 L138 66 C154 66 162 78 164 96 C158 102 150 100 146 92 C140 106 130 108 124 94 C118 108 108 108 102 94 C98 102 88 104 76 96 Z" fill="#FF4D2E"/>
+    <path d="M82 88 C92 80 104 84 108 90 C113 82 126 80 133 88 C126 95 116 95 112 91 C106 101 95 101 90 91 C86 95 83 94 82 88 Z" fill="#FF8A1F"/>
+    <path d="M58 146 Q74 130 90 146 M124 146 Q140 130 156 146" fill="none" stroke="#FFD23F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M68 164 Q80 150 92 164 M122 164 Q134 150 146 164" fill="none" stroke="#FFF7E8" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="48" cy="182" r="10" fill="#FF8FB3"/>
+    <circle cx="168" cy="182" r="10" fill="#FF8FB3"/>
+    <path d="M74 176 Q104 192 134 176 C132 220 120 240 104 240 C88 240 76 220 74 176 Z" fill="#1B0F2B"/>
+    <path d="M86 185 Q104 192 122 185 L119 195 Q104 200 89 195 Z" fill="#FFF7E8"/>
+    <ellipse cx="104" cy="228" rx="13" ry="8" fill="#FF8FB3"/>
+    <text x="180" y="-6" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="34" fill="#2A1640" transform="rotate(8 180 -6)">HA HA!</text>
+    <text x="-82" y="-34" font-size="56" transform="rotate(-10 -82 -34)">😂</text>
+    <text x="224" y="72" font-size="56" transform="rotate(10 224 72)">💀</text>
+    <text x="-52" y="112" font-size="52" transform="rotate(-8 -52 112)">🤪</text>
+  </g>
+</svg>

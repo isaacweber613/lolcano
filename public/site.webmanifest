@@ -1,0 +1,17 @@
+{
+  "name": "LOLCANO — Laugh till you snort.",
+  "short_name": "LOLCANO",
+  "description": "Fresh one-line jokes, judged blind and served hot.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF7E8",
+  "theme_color": "#FF4D2E",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
