@@ -10,7 +10,8 @@ LOLCANO is a public one-liner joke platform with a loud, sticker-covered arcade-
 
 ## What is live right now
 
-- **213 live one-liners**: 207 handcrafted originals plus 6 lab-grown jokes (the lab count grows as new drafts pass the judge).
+- **215 live one-liners**: 207 handcrafted originals plus 8 lab-grown jokes (the lab count grows as new drafts pass the judge).
+- **32-second tour video**: a silent screen recording of the live site at `/tour.mp4`, showing reactions, Explore search, a real Joke Lab forge, and a Blind Judge verdict.
 - **1,101 categories**: 100 topics across 10 universes, each crossed with 10 vibes (Clean, Relatable, Absurd, Wholesome, Weird, Dark-ish, Short, For Kids, Punny, Clever), plus the Fresh from the Lab vent.
 - **1 search bar**: instant top matches from the header; full results page across joke text and category names; separate client-side search on the Explore page for the category map.
 - **Emoji reactions**: 😂 LOL, 🤣 Snort, 😏 Smirk, 💀 I'm dead. Counts are stored in D1, and reacting to consecutive jokes keeps a daily laugh streak alive.
@@ -22,7 +23,7 @@ LOLCANO is a public one-liner joke platform with a loud, sticker-covered arcade-
 
 ## Status vs. the 10-million-joke goal
 
-Let's be straight: **this version does not contain 10 million jokes.** It contains 213 live, individually judged one-liners and a working pipeline for adding more.
+Let's be straight: **this version does not contain 10 million jokes.** It contains 215 live, individually judged one-liners and a working pipeline for adding more.
 
 A few things are true limits rather than missing effort:
 
@@ -91,7 +92,9 @@ scripts/
   build-seed.mjs          validates jokes and writes seed/seed.sql
   judge-seed.mjs          scores every seed joke through /api/judge, writes seed/judged.sql
 public/
-  fonts/, favicon.svg, og.png, og.svg, robots.txt, sitemap.xml, site.webmanifest
+  fonts/, favicon.svg, og.png, og.svg, tour.mp4, robots.txt, sitemap.xml, site.webmanifest
+emails/
+  launch.html, launch.txt  styled launch email + plain-text version
 ```
 
 `seed/seed.sql` and `seed/judged.sql` are generated and gitignored; `seed/seed.sql` is produced by `build-seed.mjs`, and `judged.sql` by `judge-seed.mjs`.
