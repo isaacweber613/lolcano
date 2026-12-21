@@ -10,6 +10,7 @@
     "worker:dev": "wrangler dev",
     "deploy": "npm run build && wrangler deploy",
     "seed:sql": "node scripts/build-seed.mjs",
+    "forge": "node scripts/forge.mjs",
     "types": "wrangler types"
   },
   "dependencies": {

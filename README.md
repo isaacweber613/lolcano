@@ -10,8 +10,8 @@ LOLCANO is a public one-liner joke platform with a loud, sticker-covered arcade-
 
 ## What is live right now
 
-- **215 live one-liners**: 207 handcrafted originals plus 8 lab-grown jokes (the lab count grows as new drafts pass the judge).
-- **32-second tour video**: a silent screen recording of the live site at `/tour.mp4`, showing reactions, Explore search, a real Joke Lab forge, and a Blind Judge verdict.
+- **Live one-liners**: 207 handcrafted originals plus lab-grown jokes (the lab count grows as new drafts pass the judge; the live count on the site is the source of truth).
+- **32-second tour video**: a silent screen recording of the live site at `/tour.mp4`, showing reactions, Explore search, a real Joke Lab forge, and a Blind Judge verdict. Recorded at 215 live one-liners.
 - **1,101 categories**: 100 topics across 10 universes, each crossed with 10 vibes (Clean, Relatable, Absurd, Wholesome, Weird, Dark-ish, Short, For Kids, Punny, Clever), plus the Fresh from the Lab vent.
 - **1 search bar**: instant top matches from the header; full results page across joke text and category names; separate client-side search on the Explore page for the category map.
 - **Emoji reactions**: 😂 LOL, 🤣 Snort, 😏 Smirk, 💀 I'm dead. Counts are stored in D1, and reacting to consecutive jokes keeps a daily laugh streak alive.
@@ -23,7 +23,7 @@ LOLCANO is a public one-liner joke platform with a loud, sticker-covered arcade-
 
 ## Status vs. the 10-million-joke goal
 
-Let's be straight: **this version does not contain 10 million jokes.** It contains 215 live, individually judged one-liners and a working pipeline for adding more.
+Let's be straight: **this version does not contain 10 million jokes.** It launched with 215 live, individually judged one-liners and a working pipeline that keeps growing them; the current live count is shown in the site header and footer.
 
 A few things are true limits rather than missing effort:
 
@@ -40,6 +40,12 @@ What is here is the full experience around a high-quality first slice: the stage
 Prompt lives in `worker/index.ts` (`buildJudgePrompt` and `judgeJoke`). The judge is asked to score 0–10 on how likely someone is to actually laugh out loud, weighting surprise, originality, clarity, and punch. It is told to be tough: 9–10 only for genuine laugh-out-loud jokes, 7–8 for a solid chuckle, 5–6 for a mild smile, and 0–4 for weak, confusing, or familiar jokes.
 
 Every seed joke in `seed/joke-results.json` was scored through the same live `/api/judge` endpoint by `scripts/judge-seed.mjs`. The current handcrafted set averages **7.9/10**: 12 killers, 189 solid, 6 below 7. The weakest scorers from the first pass were rewritten and rescored before the final seed.
+
+### Continuous forge
+
+`scripts/forge.mjs` is one pass of an always-on forge. It rotates through all 100 topics crossed with three tones (Clean, Weird, For kids), asks the live `/api/lab` for a joke, and logs the result. Only jokes that pass the 7.5 blind-judge threshold get added. Runtime state lives in `seed/forge-state.json` and the run history in `seed/forge-log.jsonl` (both gitignored).
+
+In this workspace, a T3 Code automation named **LOLCANO continuous forge** runs the script every 5 minutes. It keeps adding accepted jokes to the live site until that automation is paused or deleted. Run one pass manually with `npm run forge`.
 
 ### Joke Lab
 
@@ -91,6 +97,7 @@ scripts/
   categories.mjs          the 10 universes × 10 topics × 10 vibes map
   build-seed.mjs          validates jokes and writes seed/seed.sql
   judge-seed.mjs          scores every seed joke through /api/judge, writes seed/judged.sql
+  forge.mjs               one pass of the continuous joke forge (rotates topics + tones)
 public/
   fonts/, favicon.svg, og.png, og.svg, tour.mp4, robots.txt, sitemap.xml, site.webmanifest
 emails/

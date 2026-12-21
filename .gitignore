@@ -6,3 +6,6 @@ dist/
 .DS_Store
 seed/seed.sql
 seed/judged.sql
+
+seed/forge-state.json
+seed/forge-log.jsonl
