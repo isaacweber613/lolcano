@@ -45,7 +45,7 @@ Every seed joke in `seed/joke-results.json` was scored through the same live `/a
 
 `scripts/forge.mjs` is one pass of an always-on forge. It rotates through all 100 topics crossed with three tones (Clean, Weird, For kids), asks the live `/api/lab` for a joke, and logs the result. Only jokes that pass the 7.5 blind-judge threshold get added. Runtime state lives in `seed/forge-state.json` and the run history in `seed/forge-log.jsonl` (both gitignored).
 
-A T3 Code automation named **LOLCANO continuous forge** ran this script on a schedule for a trial batch, then was paused: the output was too formulaic and the lenient judge let too much filler through. Those 161 trial jokes are soft-hidden (`active = 0`) and can be restored or deleted later. Run one pass manually with `npm run forge` if you want to test the pipeline.
+A T3 Code automation named **LOLCANO continuous forge** ran this script on a schedule for a trial batch, then was paused: the output was too formulaic and the lenient judge let too much filler through. Those 161 trial jokes remain live in the feed for now. Run one pass manually with `npm run forge` if you want to test the pipeline.
 
 ### Joke Lab
 
