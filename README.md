@@ -41,11 +41,13 @@ Prompt lives in `worker/index.ts` (`buildJudgePrompt` and `judgeJoke`). The judg
 
 Every seed joke in `seed/joke-results.json` was scored through the same live `/api/judge` endpoint by `scripts/judge-seed.mjs`. The current handcrafted set averages **7.9/10**: 12 killers, 189 solid, 6 below 7. The weakest scorers from the first pass were rewritten and rescored before the final seed.
 
-### Continuous forge
+### DeepSeek forge
 
-`scripts/forge.mjs` is one pass of an always-on forge. It rotates through all 100 topics crossed with three tones (Clean, Weird, For kids), asks the live `/api/lab` for a joke, and logs the result. Only jokes that pass the 7.5 blind-judge threshold get added. Runtime state lives in `seed/forge-state.json` and the run history in `seed/forge-log.jsonl` (both gitignored).
+`scripts/deepseek-forge.mjs` is the active forge. Each pass rotates through the 100 topics crossed with three tones (Clean, Weird, For kids), asks DeepSeek (`deepseek-v4.1-flash-fast`) for one brand-new one-liner, checks it against every live joke, and then has a separate blind DeepSeek call score it. Only a score of 7.0 or higher is written to D1. The prompt and judge are deliberately strict: two of the first six drafts scored 5.0 and were rejected, while one at 7.0 was added.
 
-A T3 Code automation named **LOLCANO continuous forge** ran this script on a schedule for a trial batch, then was paused: the output was too formulaic and the lenient judge let too much filler through. Those 161 trial jokes remain live in the feed for now. Run one pass manually with `npm run forge` if you want to test the pipeline.
+The forge uses only the DeepSeek model configured in the local OpenCode provider. It never calls Workers AI. State lives in `seed/deepseek-state.json` and the run history in `seed/deepseek-log.jsonl` (both gitignored). Run one pass with `npm run forge`.
+
+In this workspace, a T3 Code automation named **LOLCANO DeepSeek forge** runs the script every 10 minutes. The old Workers AI forge (`scripts/forge.mjs`, `npm run forge:workers`) and its automation are paused and must remain off unless the user explicitly approves resuming them; see `AGENTS.md`.
 
 ### Joke Lab
 
@@ -97,7 +99,8 @@ scripts/
   categories.mjs          the 10 universes × 10 topics × 10 vibes map
   build-seed.mjs          validates jokes and writes seed/seed.sql
   judge-seed.mjs          scores every seed joke through /api/judge, writes seed/judged.sql
-  forge.mjs               one pass of the continuous joke forge (rotates topics + tones)
+  deepseek-forge.mjs      one pass of the active DeepSeek-only forge (strict blind judge, 7.0+)
+  forge.mjs               paused legacy Workers AI forge, kept for reference only
 public/
   fonts/, favicon.svg, og.png, og.svg, tour.mp4, robots.txt, sitemap.xml, site.webmanifest
 emails/

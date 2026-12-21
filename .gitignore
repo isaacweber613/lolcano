@@ -9,3 +9,7 @@ seed/judged.sql
 
 seed/forge-state.json
 seed/forge-log.jsonl
+
+seed/deepseek-state.json
+seed/deepseek-log.jsonl
+seed/deepseek-ingest.sql
