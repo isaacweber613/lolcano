@@ -107,7 +107,16 @@ function extractJokeText(raw: unknown): string {
   ) {
     text = text.slice(1, -1).trim();
   }
-  return cleanSingleLine(text);
+  text = cleanSingleLine(text);
+  // Language models occasionally leave a lone curly quote or a straight quote facing the wrong way.
+  // Normalize quote style so every generated joke is typographically tidy, and drop a single
+  // unmatched double quote rather than publishing a half-open quotation.
+  text = text.replace(/[“”]/g, '"').replace(/[‘’]/g, "'");
+  if (((text.match(/"/g) || []).length) % 2 === 1) {
+    text = text.replace(/"/g, '');
+  }
+  text = text.replace(/\s+([,.!?;:])/g, '$1').replace(/\s+/g, ' ').trim();
+  return text;
 }
 
 function sanitizeTopic(value: unknown): string {
