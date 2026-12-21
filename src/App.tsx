@@ -6,8 +6,6 @@ import { LaughProvider } from './laugh';
 import { CategoryPage } from './pages/Category';
 import { ExplorePage } from './pages/Explore';
 import { HomePage } from './pages/Home';
-import { JudgePage } from './pages/Judge';
-import { LabPage } from './pages/Lab';
 import { SearchPage } from './pages/Search';
 import { Link, useRoute, type Route } from './router';
 
@@ -92,9 +90,7 @@ export default function App() {
 
   useEffect(() => {
     let title = 'LOLCANO — Laugh till you snort.';
-    if (route.name === 'explore') title = 'Explore 1,101 joke vents — LOLCANO';
-    else if (route.name === 'lab') title = 'The Joke Lab: brand-new one-liners, judged blind — LOLCANO';
-    else if (route.name === 'judge') title = 'The Blind Judge: is your joke actually funny? — LOLCANO';
+    if (route.name === 'explore') title = 'Explore 1,100 joke vents — LOLCANO';
     else if (route.name === 'search') title = route.q ? `Search “${route.q}” — LOLCANO` : 'Search the volcano — LOLCANO';
     else if (route.name === 'category') {
       const found = categories.find((category) => category.slug === route.slug);
@@ -123,7 +119,7 @@ export default function App() {
   let main: React.ReactNode;
   switch (route.name) {
     case 'home':
-      main = <HomePage meta={meta} categories={categories} refreshMeta={refreshMeta} route={route} />;
+      main = <HomePage meta={meta} categories={categories} route={route} />;
       break;
     case 'explore':
       main = <ExplorePage categories={categories} meta={meta} />;
@@ -132,13 +128,7 @@ export default function App() {
       main = <CategoryPage slug={route.slug} categories={categories} meta={meta} refreshMeta={refreshMeta} />;
       break;
     case 'search':
-      main = <SearchPage q={route.q} categories={categories} refreshMeta={refreshMeta} />;
-      break;
-    case 'lab':
-      main = <LabPage categories={categories} meta={meta} refreshMeta={refreshMeta} />;
-      break;
-    case 'judge':
-      main = <JudgePage />;
+      main = <SearchPage q={route.q} categories={categories} />;
       break;
     default:
       main = <NotFoundPage />;
@@ -157,7 +147,7 @@ export default function App() {
               🌋
             </div>
             <p className="boot-title">Warming up the volcano…</p>
-            <p className="boot-sub">{bootError ? 'Taking the scenic route. Almost there.' : 'Loading jokes, vents, and judge opinions.'}</p>
+            <p className="boot-sub">{bootError ? 'Taking the scenic route. Almost there.' : 'Loading jokes and vents.'}</p>
           </main>
         ) : (
           main

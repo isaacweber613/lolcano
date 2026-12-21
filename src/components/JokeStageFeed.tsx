@@ -452,10 +452,10 @@ export const JokeStageFeed = forwardRef<JokeStageFeedHandle, Props>(function Jok
             🫥
           </div>
           <h3>{emptyTitle || 'No jokes in this vent yet.'}</h3>
-          <p>{emptyBody || 'The lab can forge the first one. It only takes a second.'}</p>
+          <p>{emptyBody || 'Try another vent while this one fills up.'}</p>
           {emptyAction || (
-            <Link to="/lab" className="btn btn-next">
-              Forge a fresh one <span aria-hidden="true">→</span>
+            <Link to="/explore" className="btn btn-next">
+              Explore other vents <span aria-hidden="true">→</span>
             </Link>
           )}
         </div>
@@ -463,9 +463,7 @@ export const JokeStageFeed = forwardRef<JokeStageFeedHandle, Props>(function Jok
     );
   }
 
-  const isLab = current.source === 'lab';
   const currentChips = current.categories.slice(0, 4);
-  const stageTitle = isLab ? 'Fresh from the lab' : 'Now erupting';
 
   return (
     <div className={`stage-wrap ${compact ? 'is-compact' : ''}`}>
@@ -473,17 +471,7 @@ export const JokeStageFeed = forwardRef<JokeStageFeedHandle, Props>(function Jok
         <div className="joke-card-top">
           <div className="joke-live">
             <span className="live-dot" aria-hidden="true" />
-            <span>{stageTitle}</span>
-          </div>
-          <div
-            className="judge-sticker"
-            title={current.note ? `Blind judge: ${current.note}` : 'Scored by a blind AI judge'}
-          >
-            <span className="judge-sticker-score">{current.score > 0 ? current.score.toFixed(1) : '—'}</span>
-            <span className="judge-sticker-label">
-              blind judge
-              <span aria-hidden="true"> /10</span>
-            </span>
+            <span>Now erupting</span>
           </div>
         </div>
 

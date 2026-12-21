@@ -9,14 +9,12 @@ import {
   type Meta,
 } from '../api';
 import { JokeStageFeed, type JokeStageFeedHandle } from '../components/JokeStageFeed';
-import { LabConsole } from '../components/LabConsole';
 import { Volcano } from '../components/Volcano';
 import { Link, type Route } from '../router';
 
 type Props = {
   meta: Meta | null;
   categories: Category[];
-  refreshMeta: () => void;
   route: Route;
 };
 
@@ -51,12 +49,11 @@ function pickFeatured(categories: Category[], limit: number): Category[] {
   return picked;
 }
 
-export function HomePage({ meta, categories, refreshMeta, route }: Props) {
+export function HomePage({ meta, categories, route }: Props) {
   const stageRef = useRef<JokeStageFeedHandle>(null);
   const stageSectionRef = useRef<HTMLDivElement>(null);
   const [leaderboard, setLeaderboard] = useState<Joke[] | null>(null);
 
-  const topics = useMemo(() => categories.filter((category) => category.kind === 'topic'), [categories]);
   const featured = useMemo(() => pickFeatured(categories, 24), [categories]);
   const tickerItems = useMemo(() => pickFeatured(categories, 22), [categories]);
 
@@ -90,11 +87,6 @@ export function HomePage({ meta, categories, refreshMeta, route }: Props) {
     void stageRef.current?.next();
   };
 
-  const handleLabAccepted = () => {
-    void loadLeaderboard();
-    // The new joke is highlighted in the lab panel; its button lets the reader send it up top.
-  };
-
   const initialJokeId = route.name === 'home' ? route.jokeId : undefined;
 
   return (
@@ -117,15 +109,15 @@ export function HomePage({ meta, categories, refreshMeta, route }: Props) {
               you <span className="title-snort">snort.</span>
             </h1>
             <p className="hero-lede">
-              A bottomless pile of one-line jokes, forged fresh and judged blind. Find your next favorite, react
-              until you’re dead, then hit next. You’re not leaving. Nobody leaves.
+              A bottomless pile of one-line jokes, sorted by what actually makes people snort. Find your next
+              favorite, react until you’re dead, then hit next. You’re not leaving. Nobody leaves.
             </p>
             <div className="hero-ctas">
               <button type="button" className="btn btn-hero" onClick={handleErupt}>
                 Erupt another joke <span aria-hidden="true">⚡</span>
               </button>
               <Link to="/explore" className="btn btn-hero-ghost">
-                Explore {meta ? formatCount(meta.categories) : '1,101'} vents <span aria-hidden="true">→</span>
+                Explore {meta ? formatCount(meta.categories) : '1,100'} vents <span aria-hidden="true">→</span>
               </Link>
             </div>
             <dl className="hero-stats" aria-label="LOLCANO live stats">
@@ -138,8 +130,8 @@ export function HomePage({ meta, categories, refreshMeta, route }: Props) {
                 <dd>{meta ? formatCount(meta.categories) : '…'}</dd>
               </div>
               <div>
-                <dt>avg judge score</dt>
-                <dd>{meta && meta.avgScore ? meta.avgScore.toFixed(1) : '…'}</dd>
+                <dt>reactions given</dt>
+                <dd>{meta ? formatCount(meta.reactions) : '…'}</dd>
               </div>
             </dl>
           </div>
@@ -166,13 +158,6 @@ export function HomePage({ meta, categories, refreshMeta, route }: Props) {
                   </span>
                 </Link>
               ))}
-              <Link to="/lab" className="ticker-item" tabIndex={copy === 1 ? -1 : undefined}>
-                <span aria-hidden="true">🧪</span>
-                Fresh from the lab
-                <span className="ticker-star" aria-hidden="true">
-                  ⚡
-                </span>
-              </Link>
             </div>
           ))}
         </div>
@@ -187,11 +172,11 @@ export function HomePage({ meta, categories, refreshMeta, route }: Props) {
             </div>
             <div className="section-head-side">
               <p>
-                Every vent has its own flavor. Start with a topic, or drill into {meta ? formatCount(meta.categories) : '1,101'} hyper-specific
+                Every vent has its own flavor. Start with a topic, or drill into {meta ? formatCount(meta.categories) : '1,100'} hyper-specific
                 categories like “Short Dog Jokes” or “Absurd Meeting Jokes.”
               </p>
               <Link to="/explore" className="text-link">
-                See all {meta ? formatCount(meta.categories) : '1,101'} vents <span aria-hidden="true">→</span>
+                See all {meta ? formatCount(meta.categories) : '1,100'} vents <span aria-hidden="true">→</span>
               </Link>
             </div>
           </div>
@@ -224,8 +209,8 @@ export function HomePage({ meta, categories, refreshMeta, route }: Props) {
             <span className="section-sticker sticker-blue">the hot list</span>
             <h2 id="hot-heading">Currently making strangers stare at their phones.</h2>
             <p>
-              The five jokes with the best blind-judge score and the most chaotic reactions right now. Tap one to
-              load it into the stage and see if you survive it.
+              The five jokes heating up the volcano right now. Tap one to load it into the stage and see if you
+              survive it.
             </p>
             <div className="hot-doodle" aria-hidden="true">
               <span>😂</span>
@@ -253,7 +238,6 @@ export function HomePage({ meta, categories, refreshMeta, route }: Props) {
                     <span className={`hot-rank rank-${index + 1}`}>{index + 1}</span>
                     <span className="hot-text">{joke.text}</span>
                     <span className="hot-meta">
-                      <span className="hot-score">{joke.score > 0 ? `${joke.score.toFixed(1)}/10` : 'fresh'}</span>
                       <span className="hot-reactions">
                         <span aria-hidden="true">😂</span> {formatCount(reactionTotal(joke))}
                       </span>
@@ -267,16 +251,6 @@ export function HomePage({ meta, categories, refreshMeta, route }: Props) {
         </div>
       </section>
 
-      <section className="section lab-section" id="lab">
-        <div className="section-inner">
-          <LabConsole
-            topics={topics}
-            onAccepted={handleLabAccepted}
-            onMetaRefresh={refreshMeta}
-            onPlayJoke={playOnStage}
-          />
-        </div>
-      </section>
     </main>
   );
 }

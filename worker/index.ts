@@ -302,7 +302,7 @@ async function getCategoriesForJokes(env: Env, ids: number[]): Promise<Map<numbe
     `SELECT jc.joke_id, c.slug, c.name, c.emoji, c.kind
      FROM joke_categories jc
      JOIN categories c ON c.slug = jc.category_slug
-     WHERE jc.joke_id IN (${placeholders})
+     WHERE jc.joke_id IN (${placeholders}) AND c.kind != 'lab'
      ORDER BY CASE c.kind WHEN 'lab' THEN 0 WHEN 'topic' THEN 1 ELSE 2 END, c.slug`
   )
     .bind(...ids)
@@ -610,9 +610,9 @@ async function handleMeta(env: Env): Promise<Response> {
               COALESCE(SUM(shares), 0) AS shares
        FROM jokes WHERE active = 1`
     ),
-    env.DB.prepare('SELECT COUNT(*) AS categories FROM categories'),
+    env.DB.prepare("SELECT COUNT(*) AS categories FROM categories WHERE kind != 'lab'"),
     env.DB.prepare(
-      'SELECT COUNT(DISTINCT jc.category_slug) AS activeCategories FROM joke_categories jc JOIN jokes j ON j.id = jc.joke_id WHERE j.active = 1'
+      "SELECT COUNT(DISTINCT jc.category_slug) AS activeCategories FROM joke_categories jc JOIN categories c ON c.slug = jc.category_slug AND c.kind != 'lab' JOIN jokes j ON j.id = jc.joke_id WHERE j.active = 1"
     ),
   ]);
   const j = (jokeResult.results?.[0] as any) || {};
@@ -643,6 +643,7 @@ async function handleCategories(env: Env): Promise<Response> {
        JOIN jokes j ON j.id = jc.joke_id AND j.active = 1
        GROUP BY jc.category_slug
      ) cnt ON cnt.category_slug = c.slug
+     WHERE c.kind != 'lab'
      ORDER BY count DESC, CASE c.kind WHEN 'lab' THEN 0 WHEN 'topic' THEN 1 ELSE 2 END, c.name`
   ).all<any>();
   const categories = (results || []).map((row: any) => ({
@@ -787,6 +788,11 @@ async function handleApi(request: Request, env: Env, url: URL): Promise<Response
   if (method === 'OPTIONS') return new Response(null, { status: 204 });
   const path = url.pathname.replace(/\/+$/, '') || '/api';
 
+  // The Workers AI binding has been removed. These endpoints stay closed permanently.
+  if (path === '/api/judge' || path === '/api/lab') {
+    return json({ error: 'The AI features have been removed.' }, { status: 410 });
+  }
+
   try {
     if (method === 'GET' && path === '/api/health') return json({ ok: true, name: 'LOLCANO' });
     if (method === 'GET' && path === '/api/meta') return await handleMeta(env);
@@ -796,20 +802,10 @@ async function handleApi(request: Request, env: Env, url: URL): Promise<Response
     if (method === 'GET' && jokeMatch) return await handleJoke(env, Number(jokeMatch[1]));
     if (method === 'POST' && path === '/api/react') return await handleReact(env, request);
     if (method === 'POST' && path === '/api/share') return await handleReact(env, request);
-    if (method === 'POST' && path === '/api/judge') return await handleJudge(env, request);
-    if (method === 'POST' && path === '/api/lab') return await handleLab(env, request);
     return json({ error: 'Not found.' }, { status: 404 });
   } catch (error: any) {
     console.error('LOLCANO API error', path, error?.stack || error);
-    const isAiRoute = path === '/api/judge' || path === '/api/lab';
-    return json(
-      {
-        error: isAiRoute
-          ? 'The joke lab is catching its breath. Give it a moment and try again.'
-          : 'Something went wrong in the volcano. Try again in a moment.',
-      },
-      { status: isAiRoute ? 503 : 500 }
-    );
+    return json({ error: 'Something went wrong in the volcano. Try again in a moment.' }, { status: 500 });
   }
 }
 

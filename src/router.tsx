@@ -5,8 +5,6 @@ export type Route =
   | { name: 'explore' }
   | { name: 'category'; slug: string }
   | { name: 'search'; q: string }
-  | { name: 'lab' }
-  | { name: 'judge' }
   | { name: 'notfound' };
 
 function parseRoute(pathname: string, search: string): Route {
@@ -18,8 +16,6 @@ function parseRoute(pathname: string, search: string): Route {
     return { name: 'home', jokeId };
   }
   if (path === '/explore') return { name: 'explore' };
-  if (path === '/lab') return { name: 'lab' };
-  if (path === '/judge') return { name: 'judge' };
   if (path === '/search') return { name: 'search', q: params.get('q') || '' };
   const categoryMatch = path.match(/^\/c\/([^/]+)$/);
   if (categoryMatch) return { name: 'category', slug: decodeURIComponent(categoryMatch[1]) };

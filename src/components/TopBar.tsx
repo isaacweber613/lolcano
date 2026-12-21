@@ -167,14 +167,8 @@ export function TopBar({ meta, route }: Props) {
           <Link to="/explore" className={activeClass('explore')}>
             Explore
           </Link>
-          <Link to="/lab" className={activeClass('lab')}>
-            Joke Lab
-            <span className="nav-spark" aria-hidden="true">
-              ✦
-            </span>
-          </Link>
-          <Link to="/judge" className={activeClass('judge')}>
-            Blind Judge
+          <Link to="/search" className={activeClass('search')}>
+            Search
           </Link>
           <span
             className={streak > 0 ? 'streak-chip is-hot' : 'streak-chip'}

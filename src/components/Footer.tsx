@@ -9,31 +9,30 @@ export function Footer({ meta }: { meta: Meta | null }) {
           <Link to="/" className="footer-logo">
             LOLCANO
           </Link>
-          <p>One-liners forged fresh, judged blind, and served hot. No recycled jokes. No chicken-crossing-the-road nonsense.</p>
+          <p>One-liners served fast and hot. No recycled jokes. No chicken-crossing-the-road nonsense.</p>
           <span className="footer-sticker">laugh responsibly</span>
         </div>
         <div className="footer-col">
           <h3>Laugh</h3>
           <Link to="/">The stage</Link>
           <Link to="/explore">Explore vents</Link>
-          <Link to="/lab">The Joke Lab</Link>
-          <Link to="/judge">Blind Judge</Link>
+          <Link to="/search">Search jokes</Link>
         </div>
         <div className="footer-col">
           <h3>The volcano, right now</h3>
           <p>
             {meta ? formatCount(meta.jokes) : '—'} live one-liners
             <br />
-            {meta ? formatCount(meta.activeCategories) : '—'} active vents of {meta ? formatCount(meta.categories) : '1,101'}
+            {meta ? formatCount(meta.activeCategories) : '—'} active vents of {meta ? formatCount(meta.categories) : '1,100'}
             <br />
-            {meta ? meta.avgScore.toFixed(1) : '—'} average blind-judge score
+            {meta ? formatCount(meta.reactions) : '—'} reactions given
           </p>
         </div>
         <div className="footer-col">
           <h3>How it works</h3>
           <p>
-            Hand-picked originals plus lab-grown drafts. Every joke is written in one line, checked for duplicates,
-            and scored blind. If it’s not funny, it doesn’t make the cut.
+            Every joke is one line, checked for duplicates, and sorted by what makes people react. Built for quick
+            laughs, easy sharing, and finding your next favorite vent.
           </p>
         </div>
       </div>

@@ -16,9 +16,6 @@
       "database_id": "5d7eb1b5-7646-4d0d-bf3c-6fbc0f055c34"
     }
   ],
-  "ai": {
-    "binding": "AI"
-  },
   "vars": {
     "SITE_URL": "https://lolcano.ynbsd6242.workers.dev"
   },

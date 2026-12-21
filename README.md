@@ -1,71 +1,44 @@
 # LOLCANO
 
-**The internet's laugh volcano.** Fresh one-line jokes, judged blind, served hot.
+**The internet's laugh volcano.** Fresh one-line jokes, served hot.
 
 Live site: https://lolcano.ynbsd6242.workers.dev
 
-![LOLCANO home page](docs/screenshot-home.png)
-
-LOLCANO is a public one-liner joke platform with a loud, sticker-covered arcade-zine look, a big red "Next joke" button, emoji reactions, a search bar that finds jokes and categories, a 1,101-vent category map, a Blind Judge that scores any joke you paste in, and a Joke Lab that invents brand-new one-liners with AI before a separate blind judge decides whether they are allowed onto the site.
+LOLCANO is a public one-liner joke platform with a loud, sticker-covered arcade-zine look, a big red "Next joke" button, emoji reactions, a search bar that finds jokes and categories, and a 1,100-vent category map.
 
 ## What is live right now
 
-- **Live one-liners**: 207 handcrafted originals plus lab-grown jokes (the lab count grows as new drafts pass the judge; the live count on the site is the source of truth).
-- **32-second tour video**: a silent screen recording of the live site at `/tour.mp4`, showing reactions, Explore search, a real Joke Lab forge, and a Blind Judge verdict. Recorded at 215 live one-liners.
-- **1,101 categories**: 100 topics across 10 universes, each crossed with 10 vibes (Clean, Relatable, Absurd, Wholesome, Weird, Dark-ish, Short, For Kids, Punny, Clever), plus the Fresh from the Lab vent.
-- **1 search bar**: instant top matches from the header; full results page across joke text and category names; separate client-side search on the Explore page for the category map.
-- **Emoji reactions**: 😂 LOL, 🤣 Snort, 😏 Smirk, 💀 I'm dead. Counts are stored in D1, and reacting to consecutive jokes keeps a daily laugh streak alive.
-- **Blind Judge** (`/judge`): paste a joke, get a score out of 10, a verdict, and a brutally short note. The judge sees only the joke text.
-- **Joke Lab** (`/lab`): choose a topic and flavor (Clean, Weird, For kids), and the lab drafts up to three original one-liners with `@cf/openai/gpt-oss-120b`. A separate blind judge (`@cf/meta/llama-4-scout-17b-16e-instruct`) scores every draft. Drafts under **7.5** are rejected. Accepted jokes are deduplicated, added to D1, and go live immediately.
-- **Shareable permalinks**: `/j/:id` renders share-specific title, description, and Open Graph tags, and opens the right joke on the stage. Copy and Share buttons are built into every joke card.
+- **377 live one-liners**: 207 hand-written originals plus 170 jokes added during earlier lab trials.
+- **1,100 categories**: 100 topics across 10 universes, each crossed with 10 vibes (Clean, Relatable, Absurd, Wholesome, Weird, Dark-ish, Short, For Kids, Punny, Clever).
+- **Search**: instant top matches from the header and a full results page across joke text and category names. The Explore page has its own live filter for the category map.
+- **Emoji reactions**: 😂 LOL, 🤣 Snort, 😏 Smirk, 💀 I'm dead. Counts are stored in Cloudflare D1. Reacting to consecutive jokes keeps a daily laugh streak alive.
+- **Shareable permalinks**: `/j/:id` renders share-specific title, description, and Open Graph tags, and opens the right joke on the stage. Copy and Share buttons are on every joke card.
 - **Keyboard play**: `Space` or `→` jumps to the next joke when you are not typing or focused on a control. `/` focuses the header search.
-- **Responsive and reduced-motion aware**: tested at desktop and 390px mobile widths with no horizontal overflow.
+- **Responsive**: tested at desktop and 390px mobile widths with no horizontal overflow.
+
+## AI features removed
+
+The Joke Lab, Blind Judge, `/api/lab`, `/api/judge`, the Cloudflare Workers AI binding, the external AI forge scripts, and all generation automations were removed. The live site no longer calls any AI model or provider, and there are no API keys in the project.
+
+Some existing jokes came from earlier AI trials, and legacy score fields remain in D1 for ordering those rows, but scores and judge labels are no longer shown in the UI or exposed as new AI calls.
 
 ## Status vs. the 10-million-joke goal
 
-Let's be straight: **this version does not contain 10 million jokes.** It launched with 215 live, individually judged one-liners and a working pipeline that keeps growing them; the current live count is shown in the site header and footer.
-
-A few things are true limits rather than missing effort:
-
-1. **10 million is a data-generation and review problem, not a UI problem.** Storing 10M rows is easy; getting all of them through a model generator and independent blind judge, then checking each for duplicates, is not something a single build session can honestly finish.
-2. **There is no way to prove a joke has never been told anywhere.** The pipeline checks for exact normalized duplicates inside LOLCANO and asks the generator to avoid common setups, clichés, and famous internet jokes. It does not search every joke site or prove absolute novelty. The site's own counts are real and are not padded to pretend otherwise.
-3. **A model score is not a guarantee of laughter.** The blind judge is a useful, consistent filter and has been run on every live handcrafted joke and every lab joke. It is still a noisy estimate of humor, not a universal verdict.
-
-What is here is the full experience around a high-quality first slice: the stage, reactions, streak, categories, search, lab, judge, sharing, and a deployment that can accept more rows. Scaling the dataset is the next engineering step, not an unfinished UI.
-
-## How the judge and lab work
-
-### Blind judge
-
-Prompt lives in `worker/index.ts` (`buildJudgePrompt` and `judgeJoke`). The judge is asked to score 0–10 on how likely someone is to actually laugh out loud, weighting surprise, originality, clarity, and punch. It is told to be tough: 9–10 only for genuine laugh-out-loud jokes, 7–8 for a solid chuckle, 5–6 for a mild smile, and 0–4 for weak, confusing, or familiar jokes.
-
-Every seed joke in `seed/joke-results.json` was scored through the `/api/judge` endpoint during the original build. The current handcrafted set averages **7.9/10**: 12 killers, 189 solid, 6 below 7. The weakest scorers from the first pass were rewritten and rescored before the final seed.
-
-### Joke additions
-
-Both automated joke pipelines were removed. The Workers AI forge and the Refuseless-backed forge had T3 Code automations, and both automations were deleted. New jokes are now written directly by the assistant, with no external model, sub-agent, or API call, and inserted into D1 only after review.
-
-### Joke Lab
-
-1. Frontend posts `{ topicSlug?, topic?, tone }` to `POST /api/lab`.
-2. The Worker asks `gpt-oss-120b` for one brand-new, clean, one-sentence joke under 34 words, with no puns, no classic setups, and no known internet jokes. It retries with `gpt-oss-20b` if the first model returns no text.
-3. The draft is cleaned, length-checked, profanity-checked, checked against common cliché openers, and normalized for a D1 duplicate check.
-4. The blind judge scores it. If it is below 7.5, the Worker generates another draft (three attempts max).
-5. On 7.5+, the joke is saved to `jokes` with `source = 'lab'`, tagged into `fresh-lab` and any matching topic/vibe vents, and returned to the page. Rejected requests return the judge's draft scores and never touch the live feed.
+This version does not contain 10 million jokes. It contains 377 live one-liners, and new jokes are now written directly by the assistant rather than generated by a model pipeline.
 
 ## Stack
 
-- **Frontend:** React 19 + Vite 8, hand-built CSS (no UI kit), self-hosted Shrikhand and DM Sans fonts.
+- **Frontend:** React 19 + Vite 8, hand-built CSS, self-hosted Shrikhand and DM Sans fonts.
 - **Hosting/API:** Cloudflare Workers with Workers Static Assets. One Worker serves the built `dist/` and handles `/api/*` plus `/j/*` share previews.
 - **Database:** Cloudflare D1 (`lolcano-db`) with `jokes`, `categories`, and `joke_categories`.
-- **AI:** Cloudflare Workers AI binding (`AI`). No API keys are shipped to the browser.
+- **AI:** None. No Workers AI binding, no external model APIs.
 - **No analytics, no trackers, no accounts.** Reactions are anonymous counters; streak and reacted state live in `localStorage`.
 
 ### Data model
 
-- `jokes`: id, text, normalized text, source (`handcrafted` or `lab`), tone, judge score/verdict/note, four reaction counters, shares, hot score, active flag, created_at.
-- `categories`: slug, name, emoji, universe, kind (`topic`, `vibe`, `lab`), parent topic, vibe, description.
-- `joke_categories`: many-to-many mappings so a joke can appear in its topic vents and topic × vibe combinations.
+- `jokes`: id, text, normalized text, source (`handcrafted` or `lab`), tone, legacy score fields, four reaction counters, shares, hot score, active flag, created_at.
+- `categories`: slug, name, emoji, universe, kind (`topic` or `vibe`), parent topic, vibe, description.
+- `joke_categories`: many-to-many mappings so a joke can appear in its topic and topic × vibe vents.
 
 ## Project layout
 
@@ -80,46 +53,41 @@ src/
     TopBar.tsx            brand, search with live suggestions, nav, streak
     Volcano.tsx           hand-drawn SVG mascot
     JokeStageFeed.tsx     feed buffer, reactions, share/copy, keyboard, prefetch
-    LabConsole.tsx        topic/tone controls, generation states, accepted/rejected cards
-    JudgeConsole.tsx      textarea, verdict ring, score rubric copy
     Footer.tsx
   pages/
-    Home.tsx, Explore.tsx, Category.tsx, Search.tsx, Lab.tsx, Judge.tsx
+    Home.tsx, Explore.tsx, Category.tsx, Search.tsx
 worker/
-  index.ts                Worker API, D1 helpers, blind judge, lab pipeline, /j/:id meta
+  index.ts                Worker API, D1 helpers, reactions, /j/:id meta
 seed/
   jokes.mjs               the 207 handcrafted originals (source of truth)
   snapshot.json           generated seed snapshot
-  judge-results.json      live blind-judge results for the handcrafted set
+  judge-results.json      legacy scores for the handcrafted set
 scripts/
   categories.mjs          the 10 universes × 10 topics × 10 vibes map
   build-seed.mjs          validates jokes and writes seed/seed.sql
 public/
-  fonts/, favicon.svg, og.png, og.svg, tour.mp4, robots.txt, sitemap.xml, site.webmanifest
-emails/
-  launch.html, launch.txt  styled launch email + plain-text version
+  fonts/, favicon.svg, og.png, og.svg, robots.txt, sitemap.xml, site.webmanifest
 ```
-
-`seed/seed.sql` is generated by `build-seed.mjs` and gitignored. `seed/judged.sql` was produced during the original build and remains gitignored.
 
 ## API
 
 | Method | Route | Purpose |
 | --- | --- | --- |
 | GET | `/api/health` | health check |
-| GET | `/api/meta` | live counts, lab count, average judge score, reactions |
-| GET | `/api/categories` | all 1,101 categories with live joke counts |
+| GET | `/api/meta` | live counts and reaction totals |
+| GET | `/api/categories` | all 1,100 categories with live joke counts |
 | GET | `/api/feed?sort=hot\|fresh\|random\|top&limit=&offset=&category=&q=&source=` | feed, category filter, text/category search |
 | GET | `/api/joke/:id` | one joke + category chips |
 | POST | `/api/react` | `{ id, type: laugh\|snort\|smirk\|dead\|share }` increments a counter and updates hot score |
-| POST | `/api/judge` | `{ joke }` → blind score, verdict, note |
-| POST | `/api/lab` | `{ topicSlug?, topic?, tone }` → accepted live joke or rejected draft scores |
+| POST | `/api/share` | alias for a share reaction |
+| POST | `/api/judge` | removed, returns 410 |
+| POST | `/api/lab` | removed, returns 410 |
 
 ## Local development
 
 ```bash
 npm install
-npm run worker:dev        # Worker API on 127.0.0.1:8787 (local D1 + remote AI)
+npm run worker:dev        # Worker API on 127.0.0.1:8787
 npm run dev               # Vite dev server on 127.0.0.1:5173, proxies /api to the Worker
 npm run build             # type-check frontend + Worker, build dist/
 npm run deploy            # build + wrangler deploy
@@ -133,14 +101,17 @@ wrangler d1 execute lolcano-db --remote --file=seed/seed.sql
 wrangler d1 execute lolcano-db --remote --file=seed/judged.sql
 ```
 
-`seed/judged.sql` is the saved scoring output from the original build.
+`seed/judged.sql` is saved scoring output from the original build.
 
 ## Design notes
 
 - Palette: paper `#FFF7E8`, ink plum `#2A1640`, hot lava `#FF4D2E`, sun `#FFD23F`, bubblegum `#FF8FB3`, aqua `#2ED3B7`, sky `#3F6BFF`.
 - Type: Shrikhand for big loud type; DM Sans for everything readable.
-- The volcano mascot is inline SVG, not an image asset. The ticker, sticker tape, hard offset shadows, rotated chips, and bold section bands carry the site's identity.
-- Accessibility: skip link, semantic landmarks, focus-visible rings, `aria-live` on the stage and lab/judge outputs, `aria-pressed` on reactions, reduced-motion handling, no horizontal overflow at 390px.
+- Accessibility: skip link, semantic landmarks, focus-visible rings, `aria-live` on the stage, `aria-pressed` on reactions, reduced-motion handling, no horizontal overflow at 390px.
+
+## Agent rules
+
+See `AGENTS.md`. Do not call any external AI provider, local model, default sub-agent for generation, or Cloudflare Workers AI without explicit permission. Do not use the `refuseless` provider at all.
 
 ## Fonts
 

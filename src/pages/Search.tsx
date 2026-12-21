@@ -6,12 +6,11 @@ import { Link } from '../router';
 type Props = {
   q: string;
   categories: Category[];
-  refreshMeta: () => void;
 };
 
 const SUGGESTED_SEARCHES = ['work', 'pizza', 'dogs', 'short', 'weird', 'money', 'sleep', 'dating'];
 
-export function SearchPage({ q, categories, refreshMeta }: Props) {
+export function SearchPage({ q, categories }: Props) {
   const query = q.trim();
 
   const matchingCategories = useMemo(() => {
@@ -43,8 +42,8 @@ export function SearchPage({ q, categories, refreshMeta }: Props) {
                   Searching for <span className="scribble-word">“{query}”</span>
                 </h1>
                 <p>
-                  Digging through every one-liner and all {categories.length || 1101} vents. If the exact joke isn’t here
-                  yet, the lab can forge a fresh one on the spot.
+                  Digging through every one-liner and all {categories.length || 1100} vents. Try a different word, or
+                  browse the vent map if this exact joke isn’t here yet.
                 </p>
               </>
             ) : (
@@ -79,7 +78,7 @@ export function SearchPage({ q, categories, refreshMeta }: Props) {
                 ))}
               </div>
               <Link to="/explore" className="btn btn-next">
-                Or browse all 1,101 vents <span aria-hidden="true">→</span>
+                Or browse all 1,100 vents <span aria-hidden="true">→</span>
               </Link>
             </div>
           ) : (
@@ -108,11 +107,11 @@ export function SearchPage({ q, categories, refreshMeta }: Props) {
                 feedParams={{ q: query, sort: 'top' }}
                 totalLabel="matching this search"
                 emptyTitle={`No jokes matched “${query}”.`}
-                emptyBody="The exact one-liner might not exist yet. Send the joke lab after this topic and it will try to forge something brand new."
+                emptyBody="Try a broader word, or browse the vent map to find something close."
                 emptyAction={
                   <div className="empty-actions-row">
-                    <Link to={`/lab?topic=${encodeURIComponent(query)}`} className="btn btn-next">
-                      Forge one in the lab <span aria-hidden="true">→</span>
+                    <Link to="/explore" className="btn btn-next">
+                      Browse vents <span aria-hidden="true">→</span>
                     </Link>
                     <Link to="/search" className="btn btn-ghost">
                       New search

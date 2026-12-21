@@ -67,11 +67,8 @@ export function CategoryPage({ slug, categories, meta, refreshMeta }: Props) {
   }
 
   const isEmpty = category.count <= 0;
-  const isLab = category.kind === 'lab';
   const isVibe = category.kind === 'vibe';
   const parentTopic = isVibe ? categories.find((item) => item.kind === 'topic' && item.slug === category.topic) : null;
-  const labHref = category.topic && category.topic !== 'fresh-lab' ? `/lab?topic=${encodeURIComponent(category.topic)}` : '/lab';
-  const topicForLab = parentTopic || (category.kind === 'topic' ? category : null);
   const countLabel = category.count === 1 ? '1 joke' : `${formatCount(category.count)} jokes`;
 
   return (
@@ -106,17 +103,12 @@ export function CategoryPage({ slug, categories, meta, refreshMeta }: Props) {
                   More {parentTopic.name.toLowerCase()} jokes <span aria-hidden="true">→</span>
                 </Link>
               )}
-              {isLab && (
-                <Link to="/lab" className="cat-parent-link">
-                  Forge a new one <span aria-hidden="true">→</span>
-                </Link>
-              )}
             </div>
           </div>
           <div className="cat-hero-art" aria-hidden="true">
             <div className="cat-art-sticker">
               <span>{category.emoji}</span>
-              <small>{isLab ? 'fresh & judged' : isVibe ? 'a very specific mood' : 'pick your poison'}</small>
+              <small>{isVibe ? 'a very specific mood' : 'pick your poison'}</small>
             </div>
           </div>
         </div>
@@ -134,15 +126,15 @@ export function CategoryPage({ slug, categories, meta, refreshMeta }: Props) {
               <span className="section-sticker sticker-orange">still warming up</span>
               <h2>This vent hasn’t erupted yet.</h2>
               <p>
-                There are no {category.name.toLowerCase()} in the live feed at the moment. Be the reason that changes:
-                send the joke lab after this exact topic, and if the blind judge laughs, the first one lands here.
+                There are no {category.name.toLowerCase()} in the live feed at the moment. Try another vent while this
+                one fills up.
               </p>
               <div className="empty-vent-actions">
-                <Link to={labHref} className="btn btn-next">
-                  Forge one in the lab <span aria-hidden="true">→</span>
+                <Link to="/explore" className="btn btn-next">
+                  Browse other vents <span aria-hidden="true">→</span>
                 </Link>
-                <Link to="/explore" className="btn btn-ghost">
-                  Browse other vents
+                <Link to="/" className="btn btn-ghost">
+                  Back to the stage
                 </Link>
               </div>
             </div>
@@ -150,13 +142,13 @@ export function CategoryPage({ slug, categories, meta, refreshMeta }: Props) {
             <>
               <JokeStageFeed
                 key={category.slug}
-                feedParams={{ category: category.slug, sort: category.kind === 'lab' ? 'fresh' : 'hot' }}
+                feedParams={{ category: category.slug, sort: 'hot' }}
                 totalLabel="in this vent"
                 emptyTitle={`No ${category.name.toLowerCase()} yet.`}
-                emptyBody="This vent is empty for now. The joke lab can forge the first one."
+                emptyBody="This vent is empty for now. Try another one."
                 emptyAction={
-                  <Link to={labHref} className="btn btn-next">
-                    Forge a fresh one <span aria-hidden="true">→</span>
+                  <Link to="/explore" className="btn btn-next">
+                    Explore other vents <span aria-hidden="true">→</span>
                   </Link>
                 }
               />
@@ -164,12 +156,6 @@ export function CategoryPage({ slug, categories, meta, refreshMeta }: Props) {
                 <Link to="/" className="text-link">
                   <span aria-hidden="true">←</span> Back to the main stage
                 </Link>
-                {!isLab && (
-                  <Link to={labHref} className="text-link">
-                    Want a brand-new {topicForLab ? topicForLab.name.toLowerCase() : ''} one-liner? Forge it in the lab{" "}
-                    <span aria-hidden="true">→</span>
-                  </Link>
-                )}
               </div>
             </>
           )}
